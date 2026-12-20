@@ -108,8 +108,6 @@ a:focus:not(:focus-visible), button:focus:not(:focus-visible), summary:focus:not
 .head-star .star { margin-right: 6px; }
 .more-words { display: none; }
 @media (max-width: 359px) {
-  .tag .tag-pic { width: 84px; }
-  .tag .tag-text { padding-left: 14px; padding-right: 12px; }
   .header-in .brand { font-size: 1rem; }
   .header-in .brand svg { display: none; }
   .nav-small summary { white-space: nowrap; }
@@ -345,15 +343,19 @@ code { font: 400 .9375em/1.4 var(--mono); overflow-wrap: break-word; word-wrap: 
 .js .code-foot button { display: inline-block; }
 
 /* ---- 7. Questions ---- */
-.tag { display: flex; align-items: stretch; max-width: 480px; margin: 28px 0 32px; overflow: hidden; border-radius: 10px; background: #f4e6cd; color: #2d2018; transform: rotate(-1deg); box-shadow: 0 18px 34px rgba(0, 0, 0, .45); }
-.tag-pic { flex: none; width: 128px; height: auto; object-fit: cover; align-self: stretch; background: #e6d3b1; }
-.tag-text { flex: 1; min-width: 0; padding: 18px 20px 16px; }
-.origin .tag h3 { color: #2d2018; font-size: 1.25rem; line-height: 1.25; }
-.origin .tag p { margin-top: 4px; font-size: 1rem; line-height: 1.45; color: #5a3f2a; }
-.origin .tag .tag-price { margin-top: 8px; color: #2d2018; }
-.tag-price b { font: 600 2rem/1.1 var(--serif); }
-.origin .tag .tag-fine { margin-top: 8px; font-size: .9375rem; }
-.tag a { color: #0c564f; font-weight: 600; white-space: nowrap; }
+.tag { position: relative; display: flex; align-items: center; max-width: 520px; margin: 14px 0 28px; padding: 20px 22px 20px 47px; border-radius: 5px 16px 16px 5px; background: #f4e7d0; color: #2a1c14; transform: rotate(-1.2deg); box-shadow: 0 14px 30px rgba(0, 0, 0, .45); }
+.tag::before { content: ""; position: absolute; left: 10px; top: 50%; width: 11px; height: 11px; margin-top: -6px; border: 2px solid #a98458; border-radius: 50%; background: var(--night); }
+.tag-pic { flex: none; width: 42px; height: 84px; margin-right: 24px; }
+.tag-text { min-width: 0; }
+.origin .tag h3 { color: #2a1c14; font-size: 1.0625rem; line-height: 1.3; }
+.origin .tag p { margin-top: 2px; font-size: .875rem; line-height: 1.45; color: #6b5a49; }
+.origin .tag .tag-price { margin-top: 6px; }
+.tag-price b { margin-right: 3px; font: 600 2rem/1.1 var(--serif); color: #0c564f; }
+.tag a { color: #0c564f; font-weight: 600; }
+@media (max-width: 479px) {
+  .tag { padding: 16px 14px 16px 34px; }
+  .tag-pic { margin-right: 14px; }
+}
 .story-star a { font-weight: 600; color: var(--amber-hi); white-space: nowrap; }
 .story-star .star { margin-left: 4px; }
 .stars { padding: 52px 0 56px; background: var(--night); color: var(--amber); }
