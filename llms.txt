@@ -1,6 +1,6 @@
 # Shelf Contained
 
-> A digital fast, with books. A free, open-source EPUB and MOBI reader for Android 6.0 and newer, about 0.4 MB, for old tablets and phones. Apache 2.0.
+> A digital fast, with books. A free, open-source EPUB, MOBI and PDF reader for Android 6.0 and newer, about 0.5 MB, for old tablets and phones. Apache 2.0.
 
 - Website: https://shelf-contained.abediaz.ai/
 - Source: https://github.com/abe238/shelf-contained
