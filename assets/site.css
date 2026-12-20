@@ -73,6 +73,10 @@ a:focus:not(:focus-visible), button:focus:not(:focus-visible), summary:focus:not
 .btn-green { background: var(--green); color: #f3f8f6; transition: background-color .2s ease-out; }
 .btn-green:hover { background: var(--green-deep); }
 .more a { display: inline-block; margin-right: 24px; padding: 8px 0; }
+.btn-line { border: 1.5px solid var(--amber-low); color: var(--amber-hi); transition: border-color .2s ease-out; }
+.btn.btn-line { padding-top: 12.5px; padding-bottom: 12.5px; }
+.btn-line:hover { border-color: var(--amber-hi); }
+.star { display: inline-block; margin: 0 8px 0 0; vertical-align: -3px; }
 .btn-soon { padding: 12px 22px; border: 1.5px dashed #7b8784; color: var(--muted); cursor: default; }
 
 /* ---- Device frames. Every screenshot keeps its own proportions. ---- */
@@ -329,6 +333,12 @@ code { font: 400 .9375em/1.4 var(--mono); overflow-wrap: break-word; word-wrap: 
 .js .code-foot button { display: inline-block; }
 
 /* ---- 7. Questions ---- */
+.story-star a { font-weight: 600; color: var(--amber-hi); white-space: nowrap; }
+.story-star .star { margin-left: 4px; }
+.stars { padding: 52px 0 56px; background: var(--night); color: var(--amber); }
+.stars h2 { color: var(--amber-hi); }
+.stars p { margin-top: 10px; max-width: 34em; font-size: 1.1875rem; line-height: 1.5; }
+.stars .btn { margin-top: 24px; white-space: nowrap; }
 .faq { padding: 76px 0 88px; }
 .faq-list { margin-top: 26px; border-bottom: 1px solid var(--line); }
 .faq details { border-top: 1px solid var(--line); }
@@ -384,6 +394,10 @@ body > abe-net-foot { --an-max: 1064px; }
   .limits .g1 { min-height: 200px; } .limits .g2 { min-height: 236px; } .limits .g3 { min-height: 258px; } .limits .g4 { min-height: 176px; }
 }
 @media (min-width: 920px) {
+  .stars-in { display: flex; align-items: center; justify-content: space-between; }
+  .stars .btn { flex: none; margin: 0 0 0 40px; }
+  .nav-wide .nav-star { color: var(--amber-hi); font-weight: 600; }
+  .hero-actions .btn-line + .link-amber { display: table; }
   h2 { font-size: 2.75rem; }
   .big { font-size: 2.125rem; }
   .wrap { padding: 0 32px; }
