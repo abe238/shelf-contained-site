@@ -256,6 +256,7 @@ abe-net,abe-net-foot{--an-bg:#0f0b08;--an-ink:#ecd3b0;--an-acc:#e7b87c;--an-mark
         <div><dt>Type</dt><dd>Three book typefaces, Literata, Newsreader and Vollkorn, at the size you choose.</dd></div>
         <div><dt>Color</dt><dd>Day, night or automatic.</dd></div>
         <div><dt>Light</dt><dd>Brightness and warmth, on two sliders inside the book.</dd></div>
+        <div><dt>Voice</dt><dd>Tap Play and it reads to you, offline, with the voice of your device.</dd></div>
         <div><dt>Access</dt><dd>Every button has a name that a screen reader can say.</dd></div>
       </dl>
     </div>
@@ -433,6 +434,7 @@ adb install app/build/outputs/apk/debug/app-debug.apk</code></pre>
       <details><summary>Can I use my library card?</summary><p>Yes, in Libby. The Free books tab has a link that opens Libby. Library loans are copy protected, so you read them in Libby itself, while everything else lives in Shelf Contained.</p></details>
       <details><summary>How do I connect my home book server or NAS?</summary><p>Run a free book server such as Calibre-Web or Calibre-Web Automated on your NAS or computer. In Shelf Contained, open <b>Book servers</b>, tap <b>Add a book server</b>, and type its address, for example <code>http://192.168.1.20:8083/opds</code>. Browse your shelves and tap the arrow on any cover to download it. Servers on the web work too, over https, and your login is stored encrypted on the device.</p></details>
       <details><summary>How do I add a book I already have?</summary><p>Tap <b>Add a book</b> and pick the EPUB or MOBI file. You can also share a download link into the app, or open a book from your Downloads with Shelf Contained.</p></details>
+      <details><summary>Can it read to me?</summary><p>Yes. Open a book, tap <b>Play</b>, and the pages turn by themselves. It uses the voice that is already on your device, free and offline. If that one sounds like a robot, add the free <b>SherpaTTS</b> on Android 10 or newer. There is also a Google Cloud voice that uses your own key. It is off until you turn it on. Then the text of the book goes to Google, and past the free amount Google charges you. <a href="https://github.com/abe238/shelf-contained/blob/main/docs/read-aloud.md">Set up a voice</a></p></details>
       <details><summary>Does it work on my old tablet?</summary><p>If it runs Android 6.0 or newer, almost certainly. That's ten-year-old hardware. If its built-in web viewer is too old, the app says so plainly and tells you what to update.</p></details>
     </div>
   </div>
