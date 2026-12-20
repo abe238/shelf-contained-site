@@ -6,7 +6,7 @@
 - Source: https://github.com/abe238/shelf-contained
 - Releases: https://github.com/abe238/shelf-contained/releases/latest
 - Newest app file, always at the same address: https://github.com/abe238/shelf-contained/releases/latest/download/shelf-contained.apk (checksum: the same address with .sha256 at the end)
-- Newest version: 1.3.0 (it adds PDF files; 1.2.0 added read aloud and a switch that keeps the screen on)
+- Newest version: 1.3.0 (it adds PDF files). Version 1.2.1 made long chapters turn fast on old tablets and added a line at the top that stops read aloud. Version 1.2.0 added read aloud, a switch that keeps the screen on, and faster adding of very large Kindle books
 - Privacy: no app account, ads or analytics. The app connects only when the reader taps something that needs it, or while the optional Google Cloud voice reads. The Offline button turns every connection off.
 - Formats: EPUB, MOBI and PDF (DRM-free), also PRC, AZW and AZW3 without copy protection. A PDF opens as pages: zoom, night colors, bookmarks and place work, but not search, highlights or read aloud. No KFX, copy-protected books or PDFs with a password. Book servers and the Gutenberg search offer EPUB only.
 - Ways to add a book: a file on the device; a Project Gutenberg search inside the app; a book server that speaks OPDS 1.2, such as Calibre-Web; the link of an EPUB or MOBI file shared from the browser.
