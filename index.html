@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shelf Contained: a digital fast, with books</title>
+<meta name="description" content="Your old tablet wants a job. Shelf Contained turns any Android 6+ tablet or phone into a free, offline e-reader. No account, no ads, no feed.">
+<link rel="canonical" href="https://shelf-contained.abediaz.ai/">
+<meta name="theme-color" content="#17110d">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Shelf Contained">
+<meta property="og:title" content="Shelf Contained: a digital fast, with books">
+<meta property="og:description" content="Your old tablet wants a job. Give it one: a free, open-source e-reader for the Android gathering dust in your drawer.">
+<meta property="og:url" content="https://shelf-contained.abediaz.ai/">
+<meta property="og:image" content="https://shelf-contained.abediaz.ai/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A tablet showing the Shelf Contained library rises out of an open drawer, under a lamp, next to the words: A digital fast, with books.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
+<link rel="icon" href="assets/icon-180.png" type="image/png" sizes="180x180">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="preload" href="assets/literata-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/figtree-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<script>/* Before first paint: say that scripts run, and whether movement is welcome. */
+(function(d,w){var c=' js';if(!(w.matchMedia&&w.matchMedia('(prefers-reduced-motion: reduce)').matches)&&w.requestAnimationFrame)c+=' motion';d.className+=c})(document.documentElement,window)</script>
+<!-- abe-net:css:start --><style id="abe-net-css">
+abe-net,abe-net-foot{display:block;position:relative;z-index:60}
+abe-net,abe-net-foot{--an-bg:#0f0b08;--an-ink:#ecd3b0;--an-acc:#e7b87c;--an-mark:#d9ac78;--an-font:Figtree, system-ui, sans-serif;--an-max:1096px}
+</style><!-- abe-net:css:end -->
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<!-- abe-net:top:start --><abe-net><template shadowrootmode="open"><style>:host{all:initial;display:block}
+.abe-net{--an-dim:color-mix(in srgb,var(--an-ink) 66%,transparent);--an-line:var(--an-line-c,color-mix(in srgb,var(--an-ink) 16%,transparent));position:relative;z-index:60;background:var(--an-bg);color:var(--an-ink);font:500 13.5px/1.2 var(--an-font);-webkit-font-smoothing:antialiased;border-bottom:1px solid var(--an-line)}
+.abe-net *{box-sizing:border-box}
+.abe-net a{color:inherit;text-decoration:none}
+.abe-net a:focus-visible,.abe-net summary:focus-visible{outline:2px solid var(--an-acc);outline-offset:2px;border-radius:4px}
+.abe-net__in{display:flex;align-items:center;gap:14px;min-height:36px;margin:0 auto;padding:0 16px;max-width:calc(var(--an-max,100%) + 32px)}
+.abe-net--full .abe-net__in{max-width:none;padding:0 28px}
+.abe-net__home{display:flex;align-items:center;gap:9px;font-weight:650;white-space:nowrap}
+.abe-net__home b{font-weight:650;font-family:var(--an-name-font,inherit)}
+.abe-net__mark{flex:none;width:10px;height:10px;background:var(--an-mark)}
+.abe-net__mark--sq{border-radius:3px}
+.abe-net__mark--dot{border-radius:50%}
+.abe-net__mark--hl{border-radius:1px;width:11px;height:11px}
+.abe-net__mark--bar{width:18px;height:3px;border-radius:2px}
+.abe-net__mark--tape{width:13px;height:7px;transform:rotate(-8deg);border-radius:1px}
+.abe-net__mark--hex{width:11px;height:12px;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.abe-net__tag{color:var(--an-dim);font-weight:450;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.abe-net__sp{flex:1}
+.abe-net details{position:static}
+.abe-net summary{list-style:none;cursor:pointer;padding:6px 10px;margin-right:-10px;border-radius:6px;white-space:nowrap;display:flex;gap:6px;align-items:center}
+.abe-net--mono summary{font:600 11.5px/1.2 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.06em;text-transform:uppercase}
+.abe-net summary::-webkit-details-marker{display:none}
+.abe-net summary:hover{background:var(--an-line)}
+.abe-net__chev{display:inline-block;transition:transform .15s}
+.abe-net details[open] .abe-net__chev{transform:rotate(180deg)}
+.abe-net__menu{position:absolute;right:max(16px,calc((100% - var(--an-max,100%)) / 2));top:calc(100% + 6px);width:min(360px,calc(100% - 32px));background:var(--an-bg);border:1px solid var(--an-line);border-radius:12px;box-shadow:0 14px 36px rgba(0,0,0,.28);padding:6px;max-height:min(calc(100vh - 60px),640px);overflow:auto}
+.abe-net--full .abe-net__menu{right:28px}
+.abe-net__menu a{display:grid;grid-template-columns:1fr auto;gap:3px 10px;padding:9px 10px;border-radius:8px}
+.abe-net__menu a:hover{background:var(--an-line)}
+.abe-net__menu b{font-weight:650}
+.abe-net__menu small{grid-column:1/-1;color:var(--an-dim);font-size:12.5px;font-weight:450;line-height:1.35}
+.abe-net__here{color:var(--an-acc);font-size:12px;font-weight:600}
+.abe-net__menu .abe-net__all{display:block;text-align:center;color:var(--an-acc);font-weight:600;border-top:1px solid var(--an-line);border-radius:0 0 8px 8px;margin-top:4px;padding:11px 10px}
+.abe-foot{background:var(--an-bg);color:var(--an-ink);font:450 13.5px/1.4 var(--an-font);border-top:1px solid var(--an-line)}
+.abe-foot__in{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:baseline;margin:0 auto;padding:18px 16px;max-width:calc(var(--an-max,100%) + 32px)}
+.abe-net--full+.abe-foot .abe-foot__in,.abe-foot--full .abe-foot__in{max-width:none;padding:18px 28px}
+.abe-foot a{color:var(--an-dim);text-decoration:none}
+.abe-foot a:hover{color:var(--an-acc)}
+.abe-foot__lead{font-weight:650;color:var(--an-ink)!important;margin-right:4px}
+.abe-foot a[aria-current]{color:var(--an-ink)}
+.abe-foot__own{color:var(--an-dim);margin-left:auto}
+@media (max-width:560px){.abe-net__tag{display:none}.abe-foot__own{margin-left:0}}
+@media (prefers-reduced-motion:reduce){.abe-net__chev{transition:none}}</style><nav class="abe-net" aria-label="Projects by Abe Diaz"><div class="abe-net__in"><a class="abe-net__home" href="https://abediaz.ai/"><span class="abe-net__mark abe-net__mark--tape" aria-hidden="true"></span><b>Abe Diaz</b></a><span class="abe-net__tag">Social Impact and Applied AI Product Leader</span><span class="abe-net__sp"></span><details><summary>10 projects <span class="abe-net__chev" aria-hidden="true">▾</span></summary><div class="abe-net__menu"><a href="https://decisiontune.com"><b>DecisionTune</b><span></span><small>A small open model that picks between options, on your own computer</small></a><a href="https://impactsignals.ai"><b>Impact Signals</b><span></span><small>A daily brief on AI for social impact and disaster response</small></a><a href="https://decisiontune.com/realstop/"><b>RealStop</b><span></span><small>Catches coding agents that stop before the work is done</small></a><a href="https://fastsecrets.abediaz.ai"><b>fastsecrets</b><span></span><small>Encrypted local secrets for people and agents</small></a><a href="https://secrets-index.abediaz.ai"><b>secrets-index</b><span></span><small>A public, rerunnable benchmark of local secrets tools</small></a><a href="https://sparephone.abediaz.ai"><b>sparephone</b><span></span><small>Give your spare phone to your agent, with safety rules in code</small></a><a href="https://marathon.abediaz.ai"><b>Marathon</b><span></span><small>Keeps your Mac awake while your agents work</small></a><a href="https://onionskin.abediaz.ai"><b>Onionskin</b><span></span><small>Edit Office files with your coding agent in a local editor</small></a><a href="https://hotin.ai"><b>hotin</b><span></span><small>What&#x27;s hot in AI today, with the evidence for every rank</small></a><a href="https://shelf-contained.abediaz.ai" aria-current="page"><b>Shelf Contained</b><span class="abe-net__here">You are here</span><small>Turns an old Android tablet into an offline book reader</small></a><a class="abe-net__all" href="https://abediaz.ai/#work">See all my work on abediaz.ai</a></div></details></div></nav></template></abe-net><script>(function(){var h=document.querySelector('abe-net'),r=h&&h.shadowRoot,d=r&&r.querySelector('details');if(!d)return;document.addEventListener('click',function(e){if(d.open&&e.composedPath().indexOf(d)<0)d.open=false});document.addEventListener('keydown',function(e){if(e.key==='Escape')d.open=false})})();</script><!-- abe-net:top:end -->
+
+<header class="site-header" id="top">
+  <div class="wrap header-in">
+    <a class="brand" href="#top">
+      <svg width="28" height="24" viewBox="0 0 28 24" aria-hidden="true" focusable="false" fill="currentColor"><rect x="2" y="4" width="4" height="15" rx="1"/><rect x="8" y="2" width="5" height="17" rx="1" opacity=".82"/><rect x="15" y="6" width="4" height="13" rx="1" opacity=".65"/><path d="M21 5l4 13.5-2.8.8L18.2 5.8z" opacity=".9"/><rect x="1" y="20" width="26" height="2" rx="1"/></svg>
+      <span>Shelf Contained</span>
+    </a>
+    <nav class="nav-wide" aria-label="On this page">
+      <a href="#how-it-works">How it works</a>
+      <a href="#features">Features</a>
+      <a href="#screenshots">Screenshots</a>
+      <a href="#install">Install</a>
+      <a href="#questions">Questions</a>
+    </nav>
+    <nav class="nav-small" aria-label="On this page">
+      <details data-menu>
+        <summary>Menu</summary>
+        <div class="nav-panel">
+          <a href="#how-it-works">How it works</a>
+          <a href="#features">Features</a>
+          <a href="#screenshots">Screenshots</a>
+          <a href="#install">Install</a>
+          <a href="#questions">Questions</a>
+        </div>
+      </details>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- 1. Hero: the old tablet comes out of the drawer, under the lamp -->
+<section class="hero" data-scene="hero" aria-labelledby="hero-heading">
+  <div class="dresser deco" aria-hidden="true"></div>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <h1 id="hero-heading">Shelf Contained</h1>
+      <p class="tagline">A digital fast, with books.</p>
+      <p class="hero-lead">Your old tablet wants a job. Give it one: a free, open-source e-reader for the Android gathering dust in your drawer.</p>
+      <p class="hero-actions">
+        <a class="btn btn-amber" href="#install" data-release-href="apk">Get the app</a>
+        <a class="link-amber" href="#how-it-works">See how it works</a>
+      </p>
+      <p class="hero-meta">Android 6 and newer. About 0.4 MB. Apache-2.0.</p>
+    </div>
+    <div class="hero-visual">
+      <div class="wall deco" aria-hidden="true">
+        <svg class="wall-books" data-depth="0.22" viewBox="0 0 1000 560" preserveAspectRatio="xMidYMax slice" focusable="false"><g class="far"><g transform="rotate(-10 21.81 170)"><rect class="c4" x="21.81" y="84.44" width="16" height="85.56" rx="1.5"/></g><g transform="rotate(-10 54.92 170)"><rect class="c1" x="54.92" y="93.64" width="20" height="76.36" rx="1.5"/></g><rect class="c1" x="77.92" y="61" width="19" height="109" rx="1.5"/><rect class="c3" x="97.92" y="63" width="16" height="107" rx="1.5"/><rect class="c3" x="114.92" y="85" width="25" height="85" rx="1.5"/><rect class="c3" x="140.92" y="95" width="16" height="75" rx="1.5"/><rect class="c3" x="157.92" y="79" width="25" height="91" rx="1.5"/><rect class="c3" x="183.92" y="56" width="17" height="114" rx="1.5"/><rect class="c4" x="201.92" y="58" width="14" height="112" rx="1.5"/><rect class="c1" x="216.9" y="157.2" width="59.2" height="12.8" rx="1.5"/><rect class="c5" x="218.9" y="137" width="55.1" height="20.2" rx="1.5"/><rect class="c3" x="220.9" y="117.5" width="50.9" height="19.5" rx="1.5"/><rect class="c3" x="280.12" y="78" width="13" height="92" rx="1.5"/><rect class="c4" x="294.12" y="48" width="26" height="122" rx="1.5"/><rect class="c4" x="321.12" y="58" width="19" height="112" rx="1.5"/><rect class="c1" x="341.12" y="82" width="15" height="88" rx="1.5"/><rect class="c3" x="357.12" y="94" width="14" height="76" rx="1.5"/><rect class="c6" x="372.12" y="62" width="21" height="108" rx="1.5"/><rect class="c2" x="394.12" y="87" width="18" height="83" rx="1.5"/><rect class="c6" x="413.12" y="70" width="14" height="100" rx="1.5"/><rect class="c3" x="428.12" y="68" width="23" height="102" rx="1.5"/><rect class="c6" x="452.12" y="49" width="19" height="121" rx="1.5"/><rect class="c1" x="472.12" y="84" width="21" height="86" rx="1.5"/><rect class="c3" x="494.12" y="93" width="26" height="77" rx="1.5"/><rect class="c2" x="521.12" y="59" width="25" height="111" rx="1.5"/><rect class="c3" x="547.12" y="75" width="14" height="95" rx="1.5"/><rect class="c3" x="580.12" y="78" width="27" height="92" rx="1.5"/><rect class="c2" x="608.12" y="76" width="13" height="94" rx="1.5"/><rect class="c5" x="622.12" y="55" width="25" height="115" rx="1.5"/><g transform="rotate(-10 669.54 170)"><rect class="c5" x="669.54" y="54.08" width="23" height="115.92" rx="1.5"/></g><rect class="c3" x="695.54" y="68" width="16" height="102" rx="1.5"/><rect class="c3" x="712.54" y="58" width="19" height="112" rx="1.5"/><rect class="c4" x="732.54" y="96" width="22" height="74" rx="1.5"/><rect class="c3" x="755.54" y="73" width="15" height="97" rx="1.5"/><g transform="rotate(-10 790.24 170)"><rect class="c2" x="790.24" y="68.8" width="17" height="101.2" rx="1.5"/></g><g transform="rotate(-10 825.03 170)"><rect class="c1" x="825.03" y="89.96" width="19" height="80.04" rx="1.5"/></g><rect class="c5" x="847" y="158.8" width="59.2" height="11.2" rx="1.5"/><rect class="c5" x="849" y="149" width="55.1" height="9.8" rx="1.5"/><rect class="c5" x="851" y="134" width="50.9" height="15" rx="1.5"/><rect class="c3" x="853" y="122" width="46.8" height="12" rx="1.5"/><rect class="c3" x="910.23" y="89" width="13" height="81" rx="1.5"/><rect class="c2" x="924.23" y="70" width="25" height="100" rx="1.5"/><rect class="c4" x="950.23" y="84" width="20" height="86" rx="1.5"/><rect class="c4" x="971.23" y="94" width="20" height="76" rx="1.5"/><rect class="c2" x="6" y="247" width="20" height="113" rx="1.5"/><rect class="c3" x="27" y="231" width="15" height="129" rx="1.5"/><rect class="c1" x="43" y="257" width="21" height="103" rx="1.5"/><rect class="c6" x="65" y="251" width="18" height="109" rx="1.5"/><rect class="c6" x="84" y="240" width="13" height="120" rx="1.5"/><rect class="c2" x="98" y="240" width="20" height="120" rx="1.5"/><g transform="rotate(-10 132.09 360)"><rect class="c5" x="132.09" y="289.16" width="16" height="70.84" rx="1.5"/></g><rect class="c3" x="188.09" y="239" width="25" height="121" rx="1.5"/><rect class="c4" x="214.09" y="243" width="16" height="117" rx="1.5"/><rect class="c2" x="231.09" y="281" width="27" height="79" rx="1.5"/><rect class="c1" x="259.09" y="269" width="19" height="91" rx="1.5"/><rect class="c4" x="279.09" y="241" width="16" height="119" rx="1.5"/><rect class="c4" x="296.09" y="229" width="13" height="131" rx="1.5"/><rect class="c6" x="310.09" y="285" width="15" height="75" rx="1.5"/><g transform="rotate(-10 347.85 360)"><rect class="c5" x="347.85" y="242.24" width="27" height="117.76" rx="1.5"/></g><rect class="c2" x="377.85" y="279" width="13" height="81" rx="1.5"/><rect class="c1" x="391.85" y="232" width="27" height="128" rx="1.5"/><rect class="c1" x="419.9" y="344.2" width="59.2" height="15.8" rx="1.5"/><rect class="c4" x="421.9" y="327.8" width="55.1" height="16.5" rx="1.5"/><rect class="c1" x="483.05" y="228" width="21" height="132" rx="1.5"/><rect class="c1" x="505.05" y="274" width="19" height="86" rx="1.5"/><rect class="c1" x="525" y="342" width="59.2" height="18" rx="1.5"/><rect class="c3" x="527" y="332.2" width="55.1" height="9.8" rx="1.5"/><rect class="c6" x="529" y="316.5" width="50.9" height="15.8" rx="1.5"/><rect class="c2" x="531" y="300" width="46.8" height="16.5" rx="1.5"/><rect class="c5" x="588.25" y="269" width="24" height="91" rx="1.5"/><rect class="c4" x="613.25" y="279" width="13" height="81" rx="1.5"/><rect class="c6" x="627.2" y="350.2" width="59.2" height="9.8" rx="1.5"/><rect class="c6" x="629.2" y="336.8" width="55.1" height="13.5" rx="1.5"/><rect class="c5" x="631.2" y="321" width="50.9" height="15.8" rx="1.5"/><rect class="c6" x="633.2" y="304.5" width="46.8" height="16.5" rx="1.5"/><rect class="c5" x="690.45" y="231" width="14" height="129" rx="1.5"/><rect class="c2" x="705.45" y="258" width="18" height="102" rx="1.5"/><rect class="c2" x="775.45" y="286" width="18" height="74" rx="1.5"/><rect class="c1" x="794.45" y="258" width="16" height="102" rx="1.5"/><rect class="c5" x="811.45" y="246" width="17" height="114" rx="1.5"/><rect class="c6" x="877.45" y="259" width="25" height="101" rx="1.5"/><rect class="c1" x="903.45" y="271" width="25" height="89" rx="1.5"/><rect class="c4" x="929.45" y="245" width="19" height="115" rx="1.5"/><rect class="c5" x="949.45" y="263" width="21" height="97" rx="1.5"/><rect class="c2" x="971.45" y="278" width="18" height="82" rx="1.5"/><rect class="c6" x="6" y="444" width="15" height="106" rx="1.5"/><rect class="c4" x="22" y="440" width="17" height="110" rx="1.5"/><rect class="c1" x="40" y="538" width="64" height="12" rx="1.5"/><rect class="c3" x="42" y="528.2" width="59.5" height="9.8" rx="1.5"/><rect class="c5" x="44" y="508" width="55" height="20.2" rx="1.5"/><rect class="c1" x="46" y="493.8" width="50.6" height="14.2" rx="1.5"/><rect class="c2" x="108" y="420" width="15" height="130" rx="1.5"/><rect class="c6" x="124" y="468" width="24" height="82" rx="1.5"/><rect class="c1" x="149" y="444" width="25" height="106" rx="1.5"/><rect class="c1" x="175" y="436" width="18" height="114" rx="1.5"/><rect class="c4" x="212" y="419" width="14" height="131" rx="1.5"/><rect class="c4" x="227" y="435" width="15" height="115" rx="1.5"/><rect class="c2" x="243" y="535" width="64" height="15" rx="1.5"/><rect class="c2" x="245" y="524.5" width="59.5" height="10.5" rx="1.5"/><rect class="c6" x="311" y="427" width="16" height="123" rx="1.5"/><rect class="c6" x="328" y="422" width="25" height="128" rx="1.5"/><rect class="c5" x="354" y="463" width="14" height="87" rx="1.5"/><rect class="c2" x="369" y="446" width="26" height="104" rx="1.5"/><rect class="c3" x="396" y="436" width="27" height="114" rx="1.5"/><rect class="c4" x="424" y="438" width="20" height="112" rx="1.5"/><rect class="c4" x="463" y="425" width="15" height="125" rx="1.5"/><rect class="c5" x="530" y="437" width="24" height="113" rx="1.5"/><rect class="c1" x="555" y="435" width="18" height="115" rx="1.5"/><rect class="c3" x="574" y="530.5" width="64" height="19.5" rx="1.5"/><rect class="c5" x="576" y="517" width="59.5" height="13.5" rx="1.5"/><rect class="c3" x="578" y="496.8" width="55" height="20.2" rx="1.5"/><rect class="c4" x="642" y="531.2" width="64" height="18.8" rx="1.5"/><rect class="c2" x="644" y="517.8" width="59.5" height="13.5" rx="1.5"/><rect class="c6" x="710" y="468" width="23" height="82" rx="1.5"/><rect class="c2" x="734" y="444" width="16" height="106" rx="1.5"/><rect class="c2" x="786" y="438" width="20" height="112" rx="1.5"/><rect class="c4" x="807" y="535" width="64" height="15" rx="1.5"/><rect class="c6" x="809" y="516.2" width="59.5" height="18.8" rx="1.5"/><rect class="c1" x="875" y="467" width="20" height="83" rx="1.5"/><rect class="c1" x="896" y="454" width="26" height="96" rx="1.5"/><rect class="c3" x="923" y="530.5" width="64" height="19.5" rx="1.5"/><rect class="c2" x="925" y="513.2" width="59.5" height="17.2" rx="1.5"/></g><path class="plank" d="M0 170h1000v9H0zM0 360h1000v9H0zM0 550h1000v9H0z"/></svg>
+        <div class="wall-shade"></div>
+      </div>
+      <svg class="cone deco" data-depth="0.04" aria-hidden="true" focusable="false" viewBox="0 0 800 680" preserveAspectRatio="none"><defs><linearGradient id="cone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0c48c" stop-opacity=".34"/><stop offset=".55" stop-color="#d9ac78" stop-opacity=".13"/><stop offset="1" stop-color="#d9ac78" stop-opacity="0"/></linearGradient></defs><path d="M354 0h92L800 680H0z" fill="url(#cone)"/><path d="M356 0h88L735 680H65z" fill="url(#cone)" opacity=".5"/></svg>
+      <svg class="dust dust-back deco" data-depth="0.12" aria-hidden="true" focusable="false" viewBox="0 0 600 560"><g fill="#e7c090"><circle cx="232" cy="379" r="1.9" opacity="0.32"/><circle cx="44" cy="87" r="1" opacity="0.39"/><circle cx="518" cy="214" r="1.9" opacity="0.6"/><circle cx="470" cy="499" r="1.9" opacity="0.46"/><circle cx="586" cy="196" r="1.9" opacity="0.3"/><circle cx="239" cy="20" r="1.3" opacity="0.54"/><circle cx="485" cy="388" r="0.8" opacity="0.61"/><circle cx="99" cy="64" r="1.9" opacity="0.59"/><circle cx="386" cy="110" r="0.8" opacity="0.44"/><circle cx="88" cy="509" r="1" opacity="0.57"/><circle cx="145" cy="65" r="0.8" opacity="0.52"/><circle cx="198" cy="151" r="1.9" opacity="0.65"/><circle cx="455" cy="292" r="1.3" opacity="0.72"/><circle cx="436" cy="138" r="1" opacity="0.67"/><circle cx="99" cy="544" r="1.3" opacity="0.64"/><circle cx="506" cy="515" r="1" opacity="0.42"/><circle cx="364" cy="541" r="1.3" opacity="0.53"/><circle cx="73" cy="519" r="1" opacity="0.44"/><circle cx="12" cy="302" r="1.3" opacity="0.37"/><circle cx="34" cy="433" r="1.3" opacity="0.46"/><circle cx="426" cy="179" r="1.9" opacity="0.31"/><circle cx="26" cy="206" r="1" opacity="0.42"/><circle cx="13" cy="389" r="1.3" opacity="0.71"/><circle cx="582" cy="446" r="1" opacity="0.33"/><circle cx="577" cy="456" r="1.9" opacity="0.48"/><circle cx="71" cy="295" r="0.8" opacity="0.27"/></g></svg>
+      <svg class="near near-l deco" aria-hidden="true" focusable="false" viewBox="0 0 230 170"><rect class="c4" x="0" y="24" width="18" height="146" rx="1.5"/><path class="bd" d="M0 41.52h18M0 47.36h18M0 149.56h18"/><path class="hl" d="M1.2 26v143"/><rect class="c5" x="19" y="67" width="19" height="103" rx="1.5"/><path class="bd" d="M19 79.36h19M19 83.48h19M19 155.58h19"/><path class="hl" d="M20.2 69v100"/><rect class="c1" x="39" y="66" width="22" height="104" rx="1.5"/><path class="bd" d="M50 86.8v47"/><path class="hl" d="M40.2 68v101"/><rect class="c4" x="62" y="55" width="22" height="115" rx="1.5"/><rect class="lb" x="65.96" y="78" width="14.08" height="29.9"/><path class="hl" d="M63.2 57v112"/><rect class="c4" x="85" y="73" width="24" height="97" rx="1.5"/><path class="bd" d="M85 84.64h24M85 88.52h24M85 156.42h24"/><path class="hl" d="M86.2 75v94"/><rect class="c5" x="110" y="42" width="24" height="128" rx="1.5"/><path class="hl" d="M111.2 44v125"/><rect class="c6" x="135" y="57" width="24" height="113" rx="1.5"/><rect class="lb" x="139.32" y="79.6" width="15.36" height="29.38"/><path class="hl" d="M136.2 59v110"/><rect class="c2" x="160" y="61" width="19" height="109" rx="1.5"/><path class="bd" d="M160 74.08h19M160 78.44h19M160 154.74h19"/><path class="hl" d="M161.2 63v106"/><rect class="c5" x="180" y="81" width="30" height="89" rx="1.5"/><path class="hl" d="M181.2 83v86"/></svg>
+      <svg class="near near-r deco" aria-hidden="true" focusable="false" viewBox="0 0 300 170"><rect class="c3" x="0" y="17" width="21" height="153" rx="1.5"/><path class="bd" d="M10.5 47.6v69"/><path class="hl" d="M1.2 19v150"/><rect class="c3" x="22" y="75" width="27" height="95" rx="1.5"/><rect class="lb" x="26.86" y="94" width="17.28" height="24.7"/><path class="hl" d="M23.2 77v92"/><rect class="c1" x="50" y="34" width="30" height="136" rx="1.5"/><path class="bd" d="M50 50.32h30M50 55.76h30M50 150.96h30"/><path class="hl" d="M51.2 36v133"/><rect class="c3" x="81" y="39" width="28" height="131" rx="1.5"/><path class="bd" d="M95 65.2v59"/><path class="hl" d="M82.2 41v128"/><rect class="c2" x="110" y="150.5" width="68.8" height="19.5" rx="1.5"/><rect class="c6" x="112" y="137" width="64" height="13.5" rx="1.5"/><rect class="c1" x="114" y="122" width="59.2" height="15" rx="1.5"/><rect class="c1" x="116" y="101" width="54.4" height="21" rx="1.5"/><rect class="c4" x="182.8" y="49" width="20" height="121" rx="1.5"/><rect class="lb" x="186.4" y="73.2" width="12.8" height="31.46"/><path class="hl" d="M184 51v118"/><rect class="c6" x="203.8" y="72" width="32" height="98" rx="1.5"/><path class="hl" d="M205 74v95"/><rect class="c6" x="236.8" y="61" width="29" height="109" rx="1.5"/><path class="hl" d="M238 63v106"/></svg>
+      <svg class="drawer shut shut-1 deco" aria-hidden="true" focusable="false" viewBox="0 0 560 200"><use xlink:href="#shut" href="#shut"/></svg>
+      <svg class="drawer shut shut-2 deco" aria-hidden="true" focusable="false" viewBox="0 0 560 200"><use xlink:href="#shut" href="#shut"/></svg>
+      <svg class="drawer shut shut-3 deco" aria-hidden="true" focusable="false" viewBox="0 0 560 200"><defs><g id="shut"><rect x="34" y="20" width="492" height="150" rx="3" fill="#2d2018" stroke="#150e09" stroke-width="3"/><path d="M36 22.5h488" stroke="#4d3828" stroke-width="2"/><rect x="52" y="38" width="456" height="114" rx="2" fill="none" stroke="#1b120c" stroke-width="1.5"/><circle cx="280" cy="98" r="11" fill="#150e09"/><circle cx="280" cy="95" r="10" fill="#8a6543"/><circle cx="277" cy="92" r="4" fill="#b48a5c"/></g></defs><use xlink:href="#shut" href="#shut"/></svg>
+      <svg class="drawer deco" aria-hidden="true" focusable="false" viewBox="0 0 560 200"><path d="M34 14h492v66H34z" fill="#080504"/><path d="M60 24h440l46 66H14z" fill="#1b120c"/><path d="M60 24L14 90h22L72 24zM500 24l46 66h-22l-36-66z" fill="#3a281b"/></svg>
+      <div class="hero-tablet" data-rise>
+        <div class="device tablet night">
+          <img src="assets/shots/03-library-night.webp" width="800" height="1280" fetchpriority="high" decoding="async" alt="The library in night colors: The Adventures of Sherlock Holmes is on top with a Keep reading button, and more book covers stand in a grid below.">
+        </div>
+      </div>
+      <svg class="drawer drawer-front deco" aria-hidden="true" focusable="false" viewBox="0 0 560 200"><defs><linearGradient id="wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a4a32"/><stop offset=".09" stop-color="#4a3322"/><stop offset="1" stop-color="#33231a"/></linearGradient></defs><rect x="6" y="87" width="548" height="106" rx="3" fill="url(#wood)"/><path d="M6 88.500h548" stroke="#a5784f" stroke-width="3"/><rect x="26" y="106" width="508" height="70" rx="2" fill="none" stroke="#20150e" stroke-width="1.5"/><path d="M26 177.500h508" stroke="#674930" stroke-width="1"/><circle cx="280" cy="144" r="13" fill="#1d130c"/><circle cx="280" cy="140" r="12" fill="#c08f5c"/><circle cx="276" cy="136" r="5" fill="#e9c392"/></svg>
+      <svg class="dust dust-front deco" data-depth="-0.1" aria-hidden="true" focusable="false" viewBox="0 0 600 560"><g fill="#f0cfa3"><circle cx="185" cy="125" r="1.9" opacity="0.43"/><circle cx="202" cy="501" r="1.9" opacity="0.35"/><circle cx="302" cy="469" r="1.3" opacity="0.36"/><circle cx="120" cy="332" r="1" opacity="0.73"/><circle cx="240" cy="173" r="1" opacity="0.36"/><circle cx="374" cy="519" r="1" opacity="0.7"/><circle cx="505" cy="221" r="1.3" opacity="0.4"/><circle cx="350" cy="415" r="1" opacity="0.67"/><circle cx="415" cy="550" r="1.3" opacity="0.58"/><circle cx="539" cy="278" r="1.3" opacity="0.58"/><circle cx="310" cy="117" r="1.3" opacity="0.51"/><circle cx="512" cy="148" r="1.9" opacity="0.63"/><circle cx="164" cy="194" r="1" opacity="0.61"/><circle cx="447" cy="134" r="1.9" opacity="0.53"/><circle cx="587" cy="103" r="1" opacity="0.57"/><circle cx="547" cy="347" r="1.9" opacity="0.3"/><circle cx="151" cy="489" r="1" opacity="0.52"/><circle cx="255" cy="94" r="1.3" opacity="0.36"/></g></svg>
+      <svg class="lamp deco" data-depth="0.04" aria-hidden="true" focusable="false" viewBox="0 0 200 420"><path d="M100 0v316" stroke="#4d382a" stroke-width="3"/><path d="M90 312h20l4 16H86z" fill="#7b5a3d"/><path d="M86 327h28c8 22 34 34 46 62H40c12-28 38-40 46-62z" fill="#3c2a1d"/><path d="M114 327c8 22 34 34 46 62h-18c-8-26-28-40-36-62z" fill="#5d4330"/><ellipse cx="100" cy="389" rx="60" ry="7" fill="#f6d9ae"/></svg>
+    </div>
+  </div>
+</section>
+
+<!-- Origin story -->
+<section class="origin" id="story" data-scene aria-labelledby="story-heading">
+  <div class="wrap origin-in">
+    <svg class="origin-art deco" aria-hidden="true" focusable="false" viewBox="0 0 460 430">
+      <defs><linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7a5838"/><stop offset="1" stop-color="#4a3322"/></linearGradient><radialGradient id="glow"><stop offset="0" stop-color="#f0c48c" stop-opacity=".34"/><stop offset="1" stop-color="#d9ac78" stop-opacity="0"/></radialGradient></defs>
+      <circle cx="236" cy="150" r="205" fill="url(#glow)"/>
+      <path d="M62 262L96 218h268l34 44z" fill="#0d0907"/>
+      <path d="M96 218L40 186l-30 34 52 42z" fill="#5d4229"/><path d="M364 218l56-32 30 34-52 42z" fill="#5d4229"/>
+      <path d="M112 262v-46c0-30 40-30 40 0s-30 34-34 8 34-58 56-26" fill="none" stroke="#8a6543" stroke-width="5" stroke-linecap="round"/>
+      <path d="M166 176l20-8 6 14-20 8z" fill="#a07c55"/>
+      <g transform="rotate(14 350 220)"><rect x="326" y="160" width="40" height="110" rx="8" fill="#2d2018" stroke="#6a4a32" stroke-width="2"/><circle cx="346" cy="182" r="9" fill="#6a4a32"/><path d="M336 202h20M336 212h20M336 222h20" stroke="#6a4a32" stroke-width="4"/></g>
+      <g data-depth="-0.05"><g transform="rotate(-7 236 180)"><rect x="170" y="14" width="140" height="290" rx="17" fill="#0d0907" stroke="#8a6543" stroke-width="2.5"/><rect x="179" y="34" width="122" height="232" rx="3" fill="#f4e6cd"/><path d="M228 24h24" stroke="#5d4330" stroke-width="3" stroke-linecap="round"/><path d="M212 58h56" stroke="#4a3322" stroke-width="5" stroke-linecap="round"/><path d="M200 82h88M192 95h96M192 108h96M192 121h74M200 140h88M192 153h96M192 166h96M192 179h96M192 192h52M200 211h88" stroke="#8d7355" stroke-width="3" stroke-linecap="round"/></g></g>
+      <path d="M62 262h336l-14 150H76z" fill="url(#card)"/><path d="M62 262h336" stroke="#b08a60" stroke-width="3"/>
+      <path d="M214 263h32l-1 60h-30z" fill="#a98458" opacity=".55"/>
+      <path d="M62 262l-40 34 34 22 10-12z" fill="#8a6543"/><path d="M398 262l40 34-34 22-10-12z" fill="#8a6543"/>
+    </svg>
+    <div class="origin-text">
+      <h2 id="story-heading">It started with a TV remote</h2>
+      <p class="origin-open">I found an old TV remote in a box. Turned out it was a 6-inch Android tablet from 2016. The TV? Long gone.</p>
+      <p>Slow chip. 1.4 GB of memory. Stuck on Android 6. But it had a USB port, and that's all Claude Code needed. A few prompts later, it was my e-reader for years of EPUBs.</p>
+      <p>Then I kept going. Free libraries. My home NAS, with the whole collection a tap away. Libby next door for library-card loans.</p>
+      <p>Big company product vibe, cheapest budget on Earth. The code is open. Own it. Break it. Make it weirder.</p>
+      <p>Bonus: it nudges you offline. No feed. No pings. Pack it for a cruise or a long flight.</p>
+      <p class="origin-end">Literacy matters. Go build one. Have fun reading.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 2. How it works -->
+<section class="how" id="how-it-works" aria-labelledby="how-heading">
+  <div class="wrap">
+    <h2 id="how-heading">How it works</h2>
+    <p class="lead">Give an old screen one quiet job.</p>
+    <ol class="steps">
+      <li>
+        <svg class="deco" aria-hidden="true" focusable="false" viewBox="0 0 260 150"><path d="M58 150c-30 0-46-8-46-22s16-18 34-18" fill="none" stroke="#7b5a3d" stroke-width="4"/><path d="M44 101h14v18H44z" fill="#a07c55"/><path d="M36 105h8M36 114h8" stroke="#a07c55" stroke-width="3"/><g transform="rotate(-9 150 150)"><rect x="92" y="14" width="92" height="138" rx="9" fill="#0d0907" stroke="#6a4a32" stroke-width="2"/><rect x="100" y="24" width="76" height="116" rx="3" fill="#2b1e15"/><path d="M142 56l-18 30h13l-4 24 20-32h-14z" fill="#d9ac78"/></g></svg>
+        <h3><span aria-hidden="true">1</span>Find the old tablet</h3>
+        <p>Dig out any Android 6+ tablet or phone. Install the app. It's 0.4 MB, smaller than most selfies.</p>
+      </li>
+      <li>
+        <svg class="deco spines" aria-hidden="true" focusable="false" viewBox="0 0 260 150"><rect class="c2" x="24" y="44" width="26" height="106" rx="1.5"/><path class="bd" d="M24 58h26M24 63h26M24 136h26"/><rect class="c4" x="51" y="30" width="32" height="120" rx="1.5"/><rect class="lb" x="57" y="54" width="20" height="30"/><rect class="c1" x="84" y="52" width="22" height="98" rx="1.5"/><path class="bd" d="M95 70v50"/><g transform="translate(0 -14)"><rect x="112" y="26" width="30" height="112" rx="1.5" fill="#d9ac78"/><path d="M112 42h30M112 47h30M112 122h30" stroke="#17110d" stroke-opacity=".5" stroke-width="1.5" fill="none"/></g><rect class="c3" x="148" y="40" width="28" height="110" rx="1.5"/><path class="bd" d="M148 54h28M148 60h28"/><rect class="c6" x="177" y="58" width="24" height="92" rx="1.5"/><rect class="c5" x="202" y="36" width="34" height="114" rx="1.5"/><rect class="lb" x="208" y="58" width="22" height="28"/></svg>
+        <h3><span aria-hidden="true">2</span>Add books</h3>
+        <p>Grab your EPUBs, or search 75,000 free classics right in the app.</p>
+      </li>
+      <li>
+        <svg class="deco" aria-hidden="true" focusable="false" viewBox="0 0 260 150"><path d="M40 150l34-124h96l-30 124z" fill="#0d0907" stroke="#6a4a32" stroke-width="2"/><path d="M53 141l28-106h78l-26 106z" fill="#2b1e15"/><path d="M86 52h60M82 64h62M79 76h61M76 88h62M73 100h44" stroke="#d9ac78" stroke-width="4" stroke-linecap="round" opacity=".8"/><path d="M188 106h40v34c0 6-4 10-10 10h-20c-6 0-10-4-10-10z" fill="#8a6543"/><path d="M228 114h6c12 0 12 22 0 22h-6" fill="none" stroke="#8a6543" stroke-width="5"/><path d="M188 106h40" stroke="#d9ac78" stroke-width="3"/><path d="M200 96c-6-8 6-12 0-22M214 96c-6-8 6-12 0-22" fill="none" stroke="#7b5a3d" stroke-width="2.5" stroke-linecap="round"/></svg>
+        <h3><span aria-hidden="true">3</span>Read offline</h3>
+        <p>Tap Offline. Everything's already on the tablet. Go.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- The same page, from night to day. Pinned while site.js runs it; two plain halves without it. -->
+<section class="dawn" id="night-and-day" data-dawn aria-labelledby="dawn-heading">
+  <h2 id="dawn-heading" class="sr-only">Night and day colors</h2>
+  <div class="dawn-stage" data-dawn-stage>
+    <div class="dawn-wall dawn-warm deco" data-dawn-glow aria-hidden="true"></div>
+    <div class="dawn-wall deco" data-dawn-day aria-hidden="true"></div>
+    <div class="window deco" aria-hidden="true">
+      <div class="sky sky-night"><svg data-dawn-move="-8" viewBox="0 0 400 260" preserveAspectRatio="xMidYMin slice" focusable="false"><g fill="#e7c9a0"><circle cx="121" cy="66" r="1.3" opacity="0.75"/><circle cx="242" cy="33" r="0.8" opacity="0.75"/><circle cx="240" cy="132" r="1" opacity="0.36"/><circle cx="367" cy="240" r="1.9" opacity="0.47"/><circle cx="77" cy="118" r="1" opacity="0.73"/><circle cx="267" cy="199" r="0.8" opacity="0.62"/><circle cx="32" cy="81" r="0.8" opacity="0.42"/><circle cx="15" cy="137" r="1.9" opacity="0.58"/><circle cx="198" cy="218" r="1.9" opacity="0.65"/><circle cx="295" cy="227" r="1" opacity="0.73"/><circle cx="49" cy="18" r="1" opacity="0.52"/><circle cx="132" cy="223" r="1.3" opacity="0.48"/><circle cx="197" cy="179" r="1.9" opacity="0.57"/><circle cx="172" cy="14" r="1.3" opacity="0.8"/><circle cx="343" cy="83" r="1.3" opacity="0.78"/><circle cx="292" cy="53" r="1" opacity="0.6"/><circle cx="293" cy="136" r="1.3" opacity="0.32"/><circle cx="246" cy="247" r="0.8" opacity="0.44"/><circle cx="34" cy="210" r="1" opacity="0.26"/><circle cx="218" cy="212" r="0.8" opacity="0.27"/><circle cx="314" cy="23" r="1.9" opacity="0.65"/><circle cx="169" cy="142" r="1" opacity="0.8"/><circle cx="158" cy="3" r="0.8" opacity="0.31"/><circle cx="274" cy="16" r="1" opacity="0.78"/><circle cx="149" cy="134" r="1" opacity="0.63"/><circle cx="173" cy="160" r="1.3" opacity="0.78"/><circle cx="193" cy="192" r="1.9" opacity="0.73"/><circle cx="197" cy="52" r="1.3" opacity="0.49"/><circle cx="368" cy="121" r="1.3" opacity="0.49"/><circle cx="132" cy="155" r="1.3" opacity="0.26"/><circle cx="212" cy="161" r="0.8" opacity="0.46"/><circle cx="301" cy="68" r="0.8" opacity="0.6"/><circle cx="170" cy="238" r="1.3" opacity="0.62"/><circle cx="180" cy="142" r="1.9" opacity="0.26"/></g></svg></div>
+      <div class="sky sky-dawn" data-dawn-glow></div>
+      <div class="sky sky-day" data-dawn-day></div>
+      <div class="sun" data-dawn-sun></div>
+      <svg class="hills hills-far" data-dawn-move="-5" viewBox="0 0 600 200" preserveAspectRatio="none" focusable="false"><path class="h-n" d="M0 70C90 20 170 60 260 44S450 4 600 56v144H0z"/><path class="h-d" data-dawn-day d="M0 70C90 20 170 60 260 44S450 4 600 56v144H0z"/></svg>
+      <svg class="hills hills-near" data-dawn-move="-11" viewBox="0 0 600 200" preserveAspectRatio="none" focusable="false"><path class="h-n" d="M0 40c120-36 210 30 320 26S500 20 600 34v166H0z"/><path class="h-d" data-dawn-day d="M0 40c120-36 210 30 320 26S500 20 600 34v166H0z"/></svg>
+      <div class="frame frame-n"></div>
+      <div class="frame frame-d" data-dawn-day></div>
+    </div>
+    <svg width="0" height="0" class="defs" aria-hidden="true" focusable="false"><defs><symbol id="sl" viewBox="0 0 640 220"><rect class="c5" x="0" y="102" width="28" height="118" rx="1.5"/><rect class="lb" x="5.04" y="125.6" width="17.92" height="30.68"/><path class="hl" d="M1.2 104v115"/><rect class="c3" x="57" y="56" width="25" height="164" rx="1.5"/><rect class="lb" x="61.5" y="88.8" width="16" height="42.64"/><path class="hl" d="M58.2 58v161"/><rect class="c4" x="83" y="104" width="20" height="116" rx="1.5"/><path class="bd" d="M83 117.92h20M83 122.56h20M83 203.76h20"/><path class="hl" d="M84.2 106v113"/><rect class="c2" x="104" y="88" width="22" height="132" rx="1.5"/><rect class="lb" x="107.96" y="114.4" width="14.08" height="34.32"/><path class="hl" d="M105.2 90v129"/><rect class="c1" x="127" y="45" width="35" height="175" rx="1.5"/><path class="hl" d="M128.2 47v172"/><rect class="c6" x="163" y="97" width="32" height="123" rx="1.5"/><path class="hl" d="M164.2 99v120"/><rect class="c6" x="196" y="193" width="89.6" height="27" rx="1.5"/><rect class="c6" x="198" y="166" width="83.3" height="27" rx="1.5"/><rect class="c3" x="200" y="147.2" width="77.1" height="18.8" rx="1.5"/><rect class="c6" x="289.6" y="67" width="22" height="153" rx="1.5"/><rect class="lb" x="293.56" y="97.6" width="14.08" height="39.78"/><path class="hl" d="M290.8 69v150"/><rect class="c5" x="312.6" y="24" width="38" height="196" rx="1.5"/><path class="bd" d="M312.6 47.52h38M312.6 55.36h38M312.6 192.56h38"/><path class="hl" d="M313.8 26v193"/><rect class="c5" x="351.6" y="82" width="20" height="138" rx="1.5"/><rect class="lb" x="355.2" y="109.6" width="12.8" height="35.88"/><path class="hl" d="M352.8 84v135"/><rect class="c2" x="372.6" y="87" width="24" height="133" rx="1.5"/><path class="bd" d="M372.6 102.96h24M372.6 108.28h24M372.6 201.38h24"/><path class="hl" d="M373.8 89v130"/><rect class="c2" x="397.6" y="32" width="40" height="188" rx="1.5"/><rect class="lb" x="404.8" y="69.6" width="25.6" height="48.88"/><path class="hl" d="M398.8 34v185"/><rect class="c6" x="438.6" y="99" width="33" height="121" rx="1.5"/><path class="bd" d="M455.1 123.2v54"/><path class="hl" d="M439.8 101v118"/><rect class="c2" x="472.6" y="89" width="26" height="131" rx="1.5"/><path class="bd" d="M485.6 115.2v59"/><path class="hl" d="M473.8 91v128"/><rect class="c2" x="499.6" y="32" width="34" height="188" rx="1.5"/><rect class="lb" x="505.72" y="69.6" width="21.76" height="48.88"/><path class="hl" d="M500.8 34v185"/><rect class="c2" x="534.6" y="41" width="32" height="179" rx="1.5"/><path class="bd" d="M534.6 62.48h32M534.6 69.64h32M534.6 194.94h32"/><path class="hl" d="M535.8 43v176"/><rect class="c1" x="567.6" y="103" width="24" height="117" rx="1.5"/><rect class="lb" x="571.92" y="126.4" width="15.36" height="30.42"/><path class="hl" d="M568.8 105v114"/></symbol><symbol id="sr" viewBox="0 0 640 220"><rect class="c2" x="0" y="67" width="28" height="153" rx="1.5"/><path class="bd" d="M14 97.6v69"/><path class="hl" d="M1.2 69v150"/><rect class="c5" x="29" y="71" width="23" height="149" rx="1.5"/><path class="hl" d="M30.2 73v146"/><rect class="c6" x="53" y="90" width="27" height="130" rx="1.5"/><rect class="lb" x="57.86" y="116" width="17.28" height="33.8"/><path class="hl" d="M54.2 92v127"/><rect class="c4" x="81" y="105" width="28" height="115" rx="1.5"/><path class="bd" d="M81 118.8h28M81 123.4h28M81 203.9h28"/><path class="hl" d="M82.2 107v112"/><rect class="c4" x="110" y="44" width="26" height="176" rx="1.5"/><path class="bd" d="M110 65.12h26M110 72.16h26M110 195.36h26"/><path class="hl" d="M111.2 46v173"/><g transform="rotate(-10 158.59 220)"><rect class="c3" x="158.59" y="103.16" width="30" height="116.84" rx="1.5"/><rect class="lb" x="163.99" y="126.528" width="19.2" height="30.3784"/><path class="hl" d="M159.79 105.16v113.84"/></g><rect class="c1" x="191.59" y="80" width="26" height="140" rx="1.5"/><path class="bd" d="M204.59 108v63"/><path class="hl" d="M192.79 82v137"/><rect class="c5" x="218.59" y="52" width="37" height="168" rx="1.5"/><path class="bd" d="M218.59 72.16h37M218.59 78.88h37M218.59 196.48h37"/><path class="hl" d="M219.79 54v165"/><rect class="c1" x="256.59" y="66" width="26" height="154" rx="1.5"/><rect class="lb" x="261.27" y="96.8" width="16.64" height="40.04"/><path class="hl" d="M257.79 68v151"/><rect class="c3" x="283.59" y="40" width="22" height="180" rx="1.5"/><rect class="lb" x="287.55" y="76" width="14.08" height="46.8"/><path class="hl" d="M284.79 42v177"/><rect class="c5" x="306.59" y="93" width="37" height="127" rx="1.5"/><path class="bd" d="M306.59 108.24h37M306.59 113.32h37M306.59 202.22h37"/><path class="hl" d="M307.79 95v124"/><rect class="c5" x="344.59" y="34" width="32" height="186" rx="1.5"/><path class="bd" d="M344.59 56.32h32M344.59 63.76h32M344.59 193.96h32"/><path class="hl" d="M345.79 36v183"/><rect class="c2" x="377.59" y="48" width="38" height="172" rx="1.5"/><path class="bd" d="M396.59 82.4v77"/><path class="hl" d="M378.79 50v169"/><rect class="c1" x="416.59" y="107" width="32" height="113" rx="1.5"/><path class="bd" d="M416.59 120.56h32M416.59 125.08h32M416.59 204.18h32"/><path class="hl" d="M417.79 109v110"/><rect class="c4" x="449.59" y="103" width="40" height="117" rx="1.5"/><path class="bd" d="M449.59 117.04h40M449.59 121.72h40M449.59 203.62h40"/><path class="hl" d="M450.79 105v114"/><rect class="c1" x="490.59" y="36" width="36" height="184" rx="1.5"/><path class="bd" d="M508.59 72.8v83"/><path class="hl" d="M491.79 38v181"/><rect class="c1" x="527.6" y="203.5" width="89.6" height="16.5" rx="1.5"/><rect class="c3" x="529.6" y="177.2" width="83.3" height="26.2" rx="1.5"/><rect class="c5" x="531.6" y="152.5" width="77.1" height="24.8" rx="1.5"/><rect class="c1" x="533.6" y="137.5" width="70.8" height="15" rx="1.5"/></symbol><symbol id="fl" viewBox="0 0 230 420"><rect class="c6" x="0" y="88" width="67" height="332" rx="1.5"/><path class="hl" d="M1.2 90v329"/><rect class="c4" x="68" y="53" width="68" height="367" rx="1.5"/><path class="bd" d="M102 126.4v165"/><path class="hl" d="M69.2 55v364"/><rect class="c2" x="137" y="37" width="55" height="383" rx="1.5"/><path class="bd" d="M137 82.96h55M137 98.28h55M137 366.38h55"/><path class="hl" d="M138.2 39v380"/></symbol><symbol id="fr" viewBox="0 0 230 420"><rect class="c6" x="0" y="96" width="63" height="324" rx="1.5"/><path class="bd" d="M0 134.88h63M0 147.84h63M0 374.64h63"/><path class="hl" d="M1.2 98v321"/><rect class="c4" x="64" y="129" width="60" height="291" rx="1.5"/><path class="bd" d="M64 163.92h60M64 175.56h60M64 379.26h60"/><path class="hl" d="M65.2 131v288"/><rect class="c2" x="125" y="42" width="62" height="378" rx="1.5"/><rect class="lb" x="136.16" y="117.6" width="39.68" height="98.28"/><path class="hl" d="M126.2 44v375"/></symbol></defs></svg>
+    <div class="row row-l deco" data-dawn-move="1.5" aria-hidden="true"><svg focusable="false"><use xlink:href="#sl" href="#sl"/></svg><svg class="lit" data-dawn-day focusable="false"><use xlink:href="#sl" href="#sl"/></svg></div>
+    <div class="row row-r deco" data-dawn-move="1.5" aria-hidden="true"><svg focusable="false"><use xlink:href="#sr" href="#sr"/></svg><svg class="lit" data-dawn-day focusable="false"><use xlink:href="#sr" href="#sr"/></svg></div>
+    <div class="sill deco" aria-hidden="true"><div class="sill-d" data-dawn-day></div></div>
+    <div class="pages">
+      <div class="page-night">
+        <div class="say" data-dawn-say="night"><h3>Amber by night</h3><p>Warm text, dark page, dim room.</p></div>
+        <div class="device tablet night"><img src="assets/shots/10-reading-night.webp" width="800" height="1280" loading="lazy" decoding="async" alt="A page of The Adventures of Sherlock Holmes in night colors: amber text on dark brown, with one word highlighted."></div>
+      </div>
+      <div class="page-day">
+        <div class="say" data-dawn-say="day"><h3>Paper by day</h3><p>Dark ink on a light page. Choose day, night or automatic.</p></div>
+        <div class="wipe" data-dawn-wipe="1"><div class="device tablet" data-dawn-wipe="-1"><img src="assets/shots/09-reading.webp" width="800" height="1280" loading="lazy" decoding="async" alt="The same page of The Adventures of Sherlock Holmes in day colors: dark text on light paper."></div></div>
+      </div>
+    </div>
+    <div class="fg fg-l deco" data-dawn-move="80" aria-hidden="true"><svg focusable="false"><use xlink:href="#fl" href="#fl"/></svg></div>
+    <div class="fg fg-r deco" data-dawn-move="95" aria-hidden="true"><svg focusable="false"><use xlink:href="#fr" href="#fr"/></svg></div>
+  </div>
+</section>
+
+<!-- 3. Features -->
+<section class="features" id="features" aria-labelledby="features-heading">
+  <div class="wrap f-read">
+    <div class="f-read-text">
+      <h2 id="features-heading">Made for long reading</h2>
+      <p class="lead">Set the page the way you like it, then leave it alone.</p>
+      <dl class="facts">
+        <div><dt>Type</dt><dd>Three book typefaces, Literata, Newsreader and Vollkorn, at the size you choose.</dd></div>
+        <div><dt>Color</dt><dd>Day, night or automatic.</dd></div>
+        <div><dt>Light</dt><dd>Brightness and warmth, on two sliders inside the book.</dd></div>
+        <div><dt>Access</dt><dd>Every button has a name that a screen reader can say.</dd></div>
+      </dl>
+    </div>
+    <div class="f-read-art" data-scene>
+      <div class="device tablet night back" data-depth="0.05"><img src="assets/shots/12-reader-settings-night.webp" width="800" height="1280" loading="lazy" decoding="async" alt="The same reading settings in night colors."></div>
+      <div class="device tablet front" data-depth="-0.05"><img src="assets/shots/11-reader-settings.webp" width="800" height="1280" loading="lazy" decoding="async" alt="Reading settings over an open book: text size, three typefaces, day, night and automatic colors, brightness and warmth."></div>
+    </div>
+  </div>
+
+  <div class="f-add" data-scene>
+    <div class="wrap f-add-in">
+      <div class="f-add-art">
+        <div class="device tablet front" data-depth="0.03"><img src="assets/shots/25-gutenberg-results.webp" width="800" height="1280" loading="lazy" decoding="async" alt="Free books: a Project Gutenberg search for Jules Verne, with a check mark on books already on the device and a download button on the others."></div>
+        <div class="device tablet back" data-depth="-0.05"><img src="assets/shots/23-books-on-a-server.webp" width="800" height="1280" loading="lazy" decoding="async" alt="Books on a home server, with covers for Middlemarch, The Moonstone, Jane Eyre and others, ready to download."></div>
+      </div>
+      <div class="f-add-text">
+        <h3 class="big">Four ways to add a book</h3>
+        <dl class="ways">
+          <div><dt>A file on the device</dt><dd>Pick one or more EPUB files.</dd></div>
+          <div><dt>Project Gutenberg</dt><dd>Search more than 75,000 free books and download them inside the app.</dd></div>
+          <div><dt>Your own book server</dt><dd>Browse Calibre-Web, or another server that speaks OPDS, at home or on the web.</dd></div>
+          <div><dt>A link from the browser</dt><dd>Share the link of an EPUB. The app asks first, then downloads the book and opens it.</dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap f-wide" data-scene>
+    <div class="device landscape" data-depth="-0.03"><img src="assets/shots/29-landscape-reading.webp" width="1280" height="800" loading="lazy" decoding="async" alt="A book open on a tablet held sideways, with wide margins and the time left in the chapter at the bottom."></div>
+    <div class="f-wide-text">
+      <h3>Upright or sideways</h3>
+      <p>The page fits itself to the way you hold the device.</p>
+      <h3>Easy to find again</h3>
+      <p>Open the contents, search inside a book or search the whole library. Mark favorites to keep them in one place.</p>
+    </div>
+  </div>
+
+  <div class="wrap f-keep" data-scene>
+    <div class="f-keep-a">
+      <h3 class="big">Keep the lines you love</h3>
+      <p>Select a word or a passage and tap Highlight. Bookmarks and highlights are listed with the chapters.</p>
+      <h3>One file to back it up</h3>
+      <p>Save your places, bookmarks, highlights and favorites to a single file. Restoring adds, never deletes. Books not included: they're already yours.</p>
+    </div>
+    <div class="device tablet" data-depth="0.03"><img src="assets/shots/14-highlight.webp" width="800" height="1280" loading="lazy" decoding="async" alt="A word selected on a book page, with a small menu that offers Highlight and Cancel."></div>
+    <div class="f-keep-phone">
+      <div class="device phone" data-depth="-0.06"><img src="assets/shots/30-phone-library.webp" width="540" height="1170" loading="lazy" decoding="async" alt="The library on a phone: The Adventures of Sherlock Holmes on top, and book covers in two columns."></div>
+      <p>Same shelf, on a phone.</p>
+    </div>
+  </div>
+
+  <!-- Honest limits: the books that are not on this shelf -->
+  <div class="wrap limits">
+    <h3 class="big">What it does not do</h3>
+    <p>Four gaps on the shelf, left on purpose.</p>
+    <ul>
+      <li class="g1"><b>PDF and Kindle files</b><span>EPUB is the only format it opens.</span></li>
+      <li class="g2"><b>Library loans</b><span>Copy-protected loans open only in the library's own app.</span></li>
+      <li class="g3"><b>Sync</b><span>Nothing moves between devices unless you move a backup file.</span></li>
+      <li class="g4"><b>App stores</b><span>You install it from GitHub.</span></li>
+      <li class="real deco" aria-hidden="true"><svg class="spines lit" focusable="false" viewBox="0 0 150 220"><rect class="c1" x="0" y="30" width="38" height="190" rx="2"/><path class="bd" d="M0 54h38M0 61h38M0 196h38"/><rect class="c4" x="40" y="8" width="46" height="212" rx="2"/><rect class="lb" x="48" y="46" width="30" height="52"/><g transform="rotate(8 88 220)"><rect class="c2" x="92" y="40" width="32" height="178" rx="2"/><path class="bd" d="M108 70v84"/></g></svg></li>
+    </ul>
+  </div>
+</section>
+
+<!-- 4. The digital fast -->
+<section class="promise" id="digital-fast" data-scene aria-labelledby="fast-heading">
+  <div class="wrap">
+    <p class="kicker">Take a digital fast</p>
+    <h2 id="fast-heading">Grab your books. <strong>Go offline.</strong> Just read.</h2>
+    <ol class="fast-steps">
+      <li><span aria-hidden="true">1</span><p><b>Grab</b> the books you want: free classics, your own collection, or loans from your local public library with Libby.</p></li>
+      <li><span aria-hidden="true">2</span><p><b>Load</b> them onto an old tablet in a few taps.</p></li>
+      <li><span aria-hidden="true">3</span><p><b>Unplug.</b> On a cruise, a long flight, a cabin weekend or a quiet Sunday. No pings, no feeds, no inbox. Only the page.</p></li>
+    </ol>
+    <p class="fast-fine">No account. No ads. No feed trying to eat your evening.</p>
+  </div>
+  <div class="promise-shelf deco" aria-hidden="true">
+    <svg class="p-far" data-depth="0.1" viewBox="0 0 1600 200" preserveAspectRatio="xMidYMax slice" focusable="false"><rect class="c3" x="0" y="107" width="33" height="93" rx="1.5"/><rect class="c1" x="34" y="89" width="27" height="111" rx="1.5"/><rect class="c4" x="62" y="85" width="33" height="115" rx="1.5"/><rect class="c3" x="96" y="88" width="32" height="112" rx="1.5"/><rect class="c6" x="129" y="66" width="18" height="134" rx="1.5"/><rect class="c3" x="217" y="114" width="22" height="86" rx="1.5"/><rect class="c3" x="240" y="87" width="27" height="113" rx="1.5"/><rect class="c6" x="268" y="50" width="29" height="150" rx="1.5"/><rect class="c2" x="298" y="77" width="26" height="123" rx="1.5"/><rect class="c4" x="325" y="123" width="23" height="77" rx="1.5"/><rect class="c3" x="349" y="61" width="18" height="139" rx="1.5"/><rect class="c4" x="368" y="76" width="18" height="124" rx="1.5"/><rect class="c1" x="387" y="122" width="29" height="78" rx="1.5"/><rect class="c4" x="417" y="52" width="29" height="148" rx="1.5"/><rect class="c2" x="447" y="76" width="26" height="124" rx="1.5"/><rect class="c1" x="474" y="121" width="22" height="79" rx="1.5"/><rect class="c4" x="497" y="68" width="27" height="132" rx="1.5"/><rect class="c6" x="525" y="83" width="18" height="117" rx="1.5"/><rect class="c5" x="544" y="110" width="29" height="90" rx="1.5"/><g transform="rotate(-10 595.59 200)"><rect class="c1" x="595.59" y="83.16" width="32" height="116.84" rx="1.5"/></g><rect class="c2" x="630.6" y="177.5" width="56" height="22.5" rx="1.5"/><rect class="c3" x="632.6" y="159.5" width="52.1" height="18" rx="1.5"/><rect class="c4" x="690.59" y="72" width="36" height="128" rx="1.5"/><rect class="c2" x="727.59" y="98" width="20" height="102" rx="1.5"/><rect class="c2" x="748.59" y="109" width="21" height="91" rx="1.5"/><rect class="c1" x="770.59" y="111" width="28" height="89" rx="1.5"/><rect class="c2" x="799.59" y="112" width="22" height="88" rx="1.5"/><rect class="c4" x="822.59" y="67" width="23" height="133" rx="1.5"/><rect class="c4" x="846.59" y="75" width="26" height="125" rx="1.5"/><rect class="c6" x="873.59" y="82" width="36" height="118" rx="1.5"/><rect class="c2" x="910.59" y="122" width="34" height="78" rx="1.5"/><rect class="c4" x="945.59" y="87" width="34" height="113" rx="1.5"/><rect class="c5" x="980.6" y="173" width="56" height="27" rx="1.5"/><rect class="c1" x="982.6" y="158.8" width="52.1" height="14.2" rx="1.5"/><rect class="c3" x="984.6" y="134" width="48.2" height="24.8" rx="1.5"/><rect class="c3" x="986.6" y="110" width="44.2" height="24" rx="1.5"/><rect class="c4" x="1040.59" y="95" width="35" height="105" rx="1.5"/><rect class="c3" x="1076.59" y="113" width="27" height="87" rx="1.5"/><rect class="c2" x="1104.59" y="52" width="35" height="148" rx="1.5"/><rect class="c5" x="1140.59" y="91" width="29" height="109" rx="1.5"/><rect class="c4" x="1170.59" y="98" width="23" height="102" rx="1.5"/><rect class="c2" x="1194.59" y="111" width="21" height="89" rx="1.5"/><rect class="c4" x="1216.59" y="96" width="33" height="104" rx="1.5"/><rect class="c3" x="1250.59" y="58" width="21" height="142" rx="1.5"/><rect class="c4" x="1272.59" y="52" width="21" height="148" rx="1.5"/><rect class="c6" x="1294.59" y="103" width="26" height="97" rx="1.5"/><rect class="c5" x="1321.59" y="114" width="32" height="86" rx="1.5"/><rect class="c2" x="1354.59" y="71" width="20" height="129" rx="1.5"/><rect class="c1" x="1375.59" y="125" width="34" height="75" rx="1.5"/><rect class="c5" x="1410.59" y="62" width="35" height="138" rx="1.5"/><rect class="c2" x="1446.59" y="112" width="26" height="88" rx="1.5"/><rect class="c5" x="1473.59" y="85" width="18" height="115" rx="1.5"/><rect class="c3" x="1492.59" y="103" width="28" height="97" rx="1.5"/><rect class="c3" x="1521.59" y="130" width="30" height="70" rx="1.5"/><rect class="c5" x="1552.59" y="93" width="23" height="107" rx="1.5"/></svg>
+    <svg class="p-near" data-depth="0.04" viewBox="0 0 1600 200" preserveAspectRatio="xMidYMax slice" focusable="false"><rect class="c3" x="56" y="121" width="40" height="79" rx="1.5"/><g transform="rotate(-10 114.85 200)"><rect class="c1" x="114.85" y="103.4" width="31" height="96.6" rx="1.5"/></g><rect class="c1" x="148.85" y="139" width="34" height="61" rx="1.5"/><rect class="c3" x="183.85" y="100" width="41" height="100" rx="1.5"/><rect class="c6" x="225.85" y="140" width="44" height="60" rx="1.5"/><rect class="c5" x="270.85" y="119" width="28" height="81" rx="1.5"/><rect class="c3" x="299.9" y="173" width="32" height="27" rx="1.5"/><rect class="c1" x="301.9" y="143" width="29.8" height="30" rx="1.5"/><rect class="c3" x="303.9" y="116.8" width="27.5" height="26.2" rx="1.5"/><g transform="rotate(-10 351.83 200)"><rect class="c5" x="351.83" y="113.52" width="45" height="86.48" rx="1.5"/></g><rect class="c1" x="428.83" y="88" width="44" height="112" rx="1.5"/><rect class="c2" x="545.83" y="98" width="40" height="102" rx="1.5"/><rect class="c2" x="586.83" y="88" width="37" height="112" rx="1.5"/><rect class="c3" x="624.8" y="171.5" width="32" height="28.5" rx="1.5"/><rect class="c4" x="626.8" y="143" width="29.8" height="28.5" rx="1.5"/><rect class="c3" x="628.8" y="123.5" width="27.5" height="19.5" rx="1.5"/><rect class="c5" x="630.8" y="91.2" width="25.3" height="32.2" rx="1.5"/><rect class="c6" x="660.83" y="148" width="28" height="52" rx="1.5"/><rect class="c2" x="743.8" y="165.5" width="32" height="34.5" rx="1.5"/><rect class="c1" x="745.8" y="136.2" width="29.8" height="29.2" rx="1.5"/><rect class="c3" x="747.8" y="101" width="27.5" height="35.2" rx="1.5"/><rect class="c1" x="749.8" y="75.5" width="25.3" height="25.5" rx="1.5"/><rect class="c4" x="779.83" y="115" width="38" height="85" rx="1.5"/><rect class="c1" x="818.8" y="171.5" width="32" height="28.5" rx="1.5"/><rect class="c6" x="820.8" y="141.5" width="29.8" height="30" rx="1.5"/><rect class="c6" x="854.8" y="167" width="32" height="33" rx="1.5"/><rect class="c2" x="856.8" y="143.8" width="29.8" height="23.2" rx="1.5"/><rect class="c3" x="890.83" y="156" width="43" height="44" rx="1.5"/><rect class="c2" x="934.83" y="108" width="51" height="92" rx="1.5"/><rect class="c2" x="1051.83" y="124" width="28" height="76" rx="1.5"/><rect class="c6" x="1184.83" y="148" width="35" height="52" rx="1.5"/><rect class="c4" x="1220.83" y="128" width="42" height="72" rx="1.5"/><rect class="c2" x="1263.83" y="121" width="37" height="79" rx="1.5"/><rect class="c4" x="1301.83" y="106" width="42" height="94" rx="1.5"/><rect class="c2" x="1344.8" y="180.5" width="32" height="19.5" rx="1.5"/><rect class="c3" x="1346.8" y="144.5" width="29.8" height="36" rx="1.5"/><rect class="c4" x="1348.8" y="125" width="27.5" height="19.5" rx="1.5"/><rect class="c4" x="1350.8" y="102.5" width="25.3" height="22.5" rx="1.5"/><rect class="c4" x="1380.83" y="116" width="48" height="84" rx="1.5"/><rect class="c3" x="1429.83" y="112" width="48" height="88" rx="1.5"/><rect class="c3" x="1478.8" y="167.8" width="32" height="32.2" rx="1.5"/><rect class="c1" x="1480.8" y="134" width="29.8" height="33.8" rx="1.5"/><rect class="c5" x="1482.8" y="95.8" width="27.5" height="38.2" rx="1.5"/><rect class="c3" x="1484.8" y="59.8" width="25.3" height="36" rx="1.5"/><rect class="c1" x="1514.83" y="131" width="49" height="69" rx="1.5"/><rect class="c1" x="1564.83" y="139" width="34" height="61" rx="1.5"/></svg>
+  </div>
+</section>
+
+<!-- 5. Screenshots -->
+<section class="shots" id="screenshots" aria-labelledby="shots-heading">
+  <div class="wrap shots-head">
+    <div>
+      <h2 id="shots-heading">Look inside</h2>
+      <p class="lead">Swipe or scroll sideways. With a keyboard, use the arrow keys.</p>
+    </div>
+    <div class="shots-buttons">
+      <button type="button" data-shots-prev aria-label="Previous screenshots"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M12.5 4.500L7 10l5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <button type="button" data-shots-next aria-label="More screenshots"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M7.5 4.500L13 10l-5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </div>
+  </div>
+  <div class="shots-track" tabindex="0" role="region" aria-labelledby="shots-heading" data-shots-track>
+    <figure><div class="device tablet"><img src="assets/shots/02-library.webp" width="800" height="1280" loading="lazy" decoding="async" alt="The library in day colors, with the current book on top and covers in a grid."></div><figcaption>Your shelf, with the book you are reading on top.</figcaption></figure>
+    <figure><div class="device tablet"><img src="assets/shots/15-contents-bookmarks-highlights.webp" width="800" height="1280" loading="lazy" decoding="async" alt="The contents of The Adventures of Sherlock Holmes, with the current chapter in green."></div><figcaption>The contents, with the chapter you are in.</figcaption></figure>
+    <figure class="is-phone"><div class="device phone"><img src="assets/shots/31-phone-reading.webp" width="540" height="1170" loading="lazy" decoding="async" alt="A book page on a phone, with the time left in the chapter at the bottom."></div><figcaption>Reading on a phone.</figcaption></figure>
+    <figure><div class="device tablet"><img src="assets/shots/34-free-books-icons.webp" width="800" height="1280" loading="lazy" decoding="async" alt="A Project Gutenberg book downloading, with its progress at the top and a Cancel button."></div><figcaption>A free book on its way. You can cancel it.</figcaption></figure>
+    <figure class="is-phone"><div class="device phone"><img src="assets/shots/35-phone-free-books-icons.webp" width="540" height="1170" loading="lazy" decoding="async" alt="Project Gutenberg search results on a phone while a book downloads."></div><figcaption>The same search on a phone.</figcaption></figure>
+    <figure><div class="device tablet"><img src="assets/shots/27-offline-on.webp" width="800" height="1280" loading="lazy" decoding="async" alt="The Book servers tab while Offline is on: a short note says to turn it off to get books."></div><figcaption>With Offline on, nothing connects.</figcaption></figure>
+    <figure><div class="device tablet"><img src="assets/shots/36-about.webp" width="800" height="1280" loading="lazy" decoding="async" alt="The About page: save a backup, restore a backup, source code and licenses."></div><figcaption>Behind the i button: your backup, the source code and the licenses.</figcaption></figure>
+  </div>
+</section>
+
+<!-- 6. Install. The switch for "Coming soon" is at the top of assets/site.js. -->
+<section class="install" id="install" aria-labelledby="install-heading">
+  <div class="wrap">
+    <h2 id="install-heading">Install</h2>
+    <p class="lead">Three ways in. Pick your favorite.<span data-when="soon"> The app lands soon.</span></p>
+    <div class="ways-in">
+      <div class="way way-apk">
+        <h3>Download the app</h3>
+        <ol>
+          <li>On your tablet or phone, tap the button below.</li>
+          <li>Open the downloaded file.</li>
+          <li>If Android asks, allow installs from your browser, then tap Install.</li>
+        </ol>
+        <p><span class="btn btn-soon" data-release="soon" data-release-to="apk" data-release-label="Download the app"><span class="sr-only">Download the app: </span>Coming soon</span></p>
+        <p class="more" data-when="released" hidden><span data-release="soon" data-release-to="checksum" data-release-label="Checksum file" data-release-class="plain"></span><span data-release="soon" data-release-to="releases" data-release-label="All releases" data-release-class="plain"></span></p>
+      </div>
+      <div class="way way-obt">
+        <h3>Get updates with Obtainium</h3>
+        <ol>
+          <li>Install <a href="https://obtainium.imranr.dev">Obtainium</a>, a free app that installs apps straight from their makers.</li>
+          <li>On your device, tap the button below. Obtainium opens with Shelf Contained filled in.</li>
+          <li>Tap Add, then Install. Obtainium tells you when a new version is out.</li>
+        </ol>
+        <p><span class="btn btn-soon" data-release="soon" data-release-to="obtainium" data-release-label="Add to Obtainium"><span class="sr-only">Add to Obtainium: </span>Coming soon</span></p>
+      </div>
+      <div class="way way-build">
+        <div class="build-text">
+          <h3>Build it yourself</h3>
+          <ol>
+            <li>Install <a href="https://developer.android.com/studio">Android Studio</a>. It's free, and it brings everything else you need.</li>
+            <li>Choose <b>Get from Version Control</b> and paste <code>https://github.com/abe238/shelf-contained</code>.</li>
+            <li>Plug in your tablet with USB debugging on and press the green <b>Run</b> button.</li>
+          </ol>
+          <p>No coding needed.</p>
+          <p><span class="btn btn-soon" data-release="soon" data-release-to="source" data-release-label="Source on GitHub"><span class="sr-only">Source on GitHub: </span>Coming soon</span></p>
+        </div>
+        <div class="code">
+          <p class="code-lead">Comfortable in a terminal? With JDK 21 and the Android SDK, these commands do the same.</p>
+          <pre tabindex="0" role="region" aria-label="Build commands"><code id="build-commands">git clone https://github.com/abe238/shelf-contained.git
+cd shelf-contained
+./gradlew assembleDebug
+adb install app/build/outputs/apk/debug/app-debug.apk</code></pre>
+          <p class="code-foot"><span class="code-hint">Slide the box sideways to see the long lines.</span><button type="button" data-copy="build-commands">Copy commands</button><span class="sr-only" aria-live="polite" data-copy-status></span></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. Questions -->
+<section class="faq" id="questions" aria-labelledby="faq-heading">
+  <div class="wrap faq-in">
+    <h2 id="faq-heading">Questions</h2>
+    <div class="faq-list">
+      <details><summary>Which books can I get?</summary><p>Any EPUB without copy protection. That covers the classics, a lot of new indie books, and the books you already own as files. PDF, MOBI and copy-protected books don't open in this version.</p></details>
+      <details><summary>Which free libraries are built in?</summary><p><b>Project Gutenberg</b>: search over 75,000 free classics right inside the app and download them in one tap. <b>Standard Ebooks</b>: beautifully formatted public-domain classics. <b>Internet Archive</b> and <b>ManyBooks</b>: huge free collections. On any of these sites, pick the EPUB download, then open the file with Shelf Contained.</p></details>
+      <details><summary>Can I use my library card?</summary><p>Yes, in Libby. The Free books tab has a link that opens Libby. Library loans are copy protected, so you read them in Libby itself, while everything else lives in Shelf Contained.</p></details>
+      <details><summary>How do I connect my home book server or NAS?</summary><p>Run a free book server such as Calibre-Web or Calibre-Web Automated on your NAS or computer. In Shelf Contained, open <b>Book servers</b>, tap <b>Add a book server</b>, and type its address, for example <code>http://192.168.1.20:8083/opds</code>. Browse your shelves and tap the arrow on any cover to download it. Servers on the web work too, over https, and your login is stored encrypted on the device.</p></details>
+      <details><summary>How do I add a book I already have?</summary><p>Tap <b>Add a book</b> and pick the EPUB file. You can also share a download link into the app, or open an EPUB from your Downloads with Shelf Contained.</p></details>
+      <details><summary>Does it work on my old tablet?</summary><p>If it runs Android 6.0 or newer, almost certainly. That's ten-year-old hardware. If its built-in web viewer is too old, the app says so plainly and tells you what to update.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- abe-net:foot:start --><abe-net-foot><template shadowrootmode="open"><style>:host{all:initial;display:block}
+.abe-net{--an-dim:color-mix(in srgb,var(--an-ink) 66%,transparent);--an-line:var(--an-line-c,color-mix(in srgb,var(--an-ink) 16%,transparent));position:relative;z-index:60;background:var(--an-bg);color:var(--an-ink);font:500 13.5px/1.2 var(--an-font);-webkit-font-smoothing:antialiased;border-bottom:1px solid var(--an-line)}
+.abe-net *{box-sizing:border-box}
+.abe-net a{color:inherit;text-decoration:none}
+.abe-net a:focus-visible,.abe-net summary:focus-visible{outline:2px solid var(--an-acc);outline-offset:2px;border-radius:4px}
+.abe-net__in{display:flex;align-items:center;gap:14px;min-height:36px;margin:0 auto;padding:0 16px;max-width:calc(var(--an-max,100%) + 32px)}
+.abe-net--full .abe-net__in{max-width:none;padding:0 28px}
+.abe-net__home{display:flex;align-items:center;gap:9px;font-weight:650;white-space:nowrap}
+.abe-net__home b{font-weight:650;font-family:var(--an-name-font,inherit)}
+.abe-net__mark{flex:none;width:10px;height:10px;background:var(--an-mark)}
+.abe-net__mark--sq{border-radius:3px}
+.abe-net__mark--dot{border-radius:50%}
+.abe-net__mark--hl{border-radius:1px;width:11px;height:11px}
+.abe-net__mark--bar{width:18px;height:3px;border-radius:2px}
+.abe-net__mark--tape{width:13px;height:7px;transform:rotate(-8deg);border-radius:1px}
+.abe-net__mark--hex{width:11px;height:12px;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.abe-net__tag{color:var(--an-dim);font-weight:450;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.abe-net__sp{flex:1}
+.abe-net details{position:static}
+.abe-net summary{list-style:none;cursor:pointer;padding:6px 10px;margin-right:-10px;border-radius:6px;white-space:nowrap;display:flex;gap:6px;align-items:center}
+.abe-net--mono summary{font:600 11.5px/1.2 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.06em;text-transform:uppercase}
+.abe-net summary::-webkit-details-marker{display:none}
+.abe-net summary:hover{background:var(--an-line)}
+.abe-net__chev{display:inline-block;transition:transform .15s}
+.abe-net details[open] .abe-net__chev{transform:rotate(180deg)}
+.abe-net__menu{position:absolute;right:max(16px,calc((100% - var(--an-max,100%)) / 2));top:calc(100% + 6px);width:min(360px,calc(100% - 32px));background:var(--an-bg);border:1px solid var(--an-line);border-radius:12px;box-shadow:0 14px 36px rgba(0,0,0,.28);padding:6px;max-height:min(calc(100vh - 60px),640px);overflow:auto}
+.abe-net--full .abe-net__menu{right:28px}
+.abe-net__menu a{display:grid;grid-template-columns:1fr auto;gap:3px 10px;padding:9px 10px;border-radius:8px}
+.abe-net__menu a:hover{background:var(--an-line)}
+.abe-net__menu b{font-weight:650}
+.abe-net__menu small{grid-column:1/-1;color:var(--an-dim);font-size:12.5px;font-weight:450;line-height:1.35}
+.abe-net__here{color:var(--an-acc);font-size:12px;font-weight:600}
+.abe-net__menu .abe-net__all{display:block;text-align:center;color:var(--an-acc);font-weight:600;border-top:1px solid var(--an-line);border-radius:0 0 8px 8px;margin-top:4px;padding:11px 10px}
+.abe-foot{background:var(--an-bg);color:var(--an-ink);font:450 13.5px/1.4 var(--an-font);border-top:1px solid var(--an-line)}
+.abe-foot__in{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:baseline;margin:0 auto;padding:18px 16px;max-width:calc(var(--an-max,100%) + 32px)}
+.abe-net--full+.abe-foot .abe-foot__in,.abe-foot--full .abe-foot__in{max-width:none;padding:18px 28px}
+.abe-foot a{color:var(--an-dim);text-decoration:none}
+.abe-foot a:hover{color:var(--an-acc)}
+.abe-foot__lead{font-weight:650;color:var(--an-ink)!important;margin-right:4px}
+.abe-foot a[aria-current]{color:var(--an-ink)}
+.abe-foot__own{color:var(--an-dim);margin-left:auto}
+@media (max-width:560px){.abe-net__tag{display:none}.abe-foot__own{margin-left:0}}
+@media (prefers-reduced-motion:reduce){.abe-net__chev{transition:none}}</style><footer class="abe-foot"><div class="abe-foot__in"><a class="abe-foot__lead" href="https://abediaz.ai/">More from Abe Diaz</a><a href="https://decisiontune.com">DecisionTune</a><a href="https://impactsignals.ai">Impact Signals</a><a href="https://decisiontune.com/realstop/">RealStop</a><a href="https://fastsecrets.abediaz.ai">fastsecrets</a><a href="https://secrets-index.abediaz.ai">secrets-index</a><a href="https://sparephone.abediaz.ai">sparephone</a><a href="https://marathon.abediaz.ai">Marathon</a><a href="https://onionskin.abediaz.ai">Onionskin</a><a href="https://hotin.ai">hotin</a><a href="https://shelf-contained.abediaz.ai" aria-current="page">Shelf Contained</a><span class="abe-foot__own">Opinions are my own.</span></div></footer></template></abe-net-foot><!-- abe-net:foot:end -->
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Made by <a href="https://abediaz.ai">abe238</a>. Open source under the Apache-2.0 license. <span data-release="soon" data-release-to="privacy" data-release-label="Privacy" data-release-class="plain"></span></p>
+    <p class="fine">Project Gutenberg is a trademark of its owner; this app is not affiliated with it.</p>
+    <p><a href="#top">Back to top</a></p>
+  </div>
+</footer>
+<script src="assets/site.js" defer></script>
+</body>
+</html>

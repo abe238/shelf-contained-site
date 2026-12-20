@@ -1,0 +1,19 @@
+# Shelf Contained
+
+> A digital fast, with books. A free, open-source EPUB reader for Android 6.0 and newer, about 0.4 MB, for old tablets and phones. Apache 2.0.
+
+- Website: https://shelf-contained.abediaz.ai/
+- Source: https://github.com/abe238/shelf-contained (public from the first release)
+- Releases: https://github.com/abe238/shelf-contained/releases/latest (the website says "Coming soon" until the first one is out)
+- Newest app file, always at the same address from the first release: https://github.com/abe238/shelf-contained/releases/latest/download/shelf-contained.apk (checksum: the same address with .sha256 at the end)
+- Privacy: no app account, ads or analytics. The app connects only when the reader taps something that needs it. The Offline button turns every connection off.
+- Formats: EPUB without copy protection. No PDF, MOBI, AZW or copy-protected EPUB.
+- Ways to add a book: a file on the device; a Project Gutenberg search inside the app; a book server that speaks OPDS 1.2, such as Calibre-Web; the link of an EPUB shared from the browser.
+- Book servers: `http://` only for private home addresses, without a login; `https://` for everything else, with an optional login that is stored encrypted on the device.
+- Reading: three book typefaces, text size, day, night and automatic colors, brightness, warmth, contents, bookmarks, highlights, search in a book and in the library, favorites.
+- Backup: one file with places, bookmarks, highlights, favorites and settings. It does not hold books, book servers or logins, and it is not encrypted. There is no sync.
+- Needs: Android 6.0 (API 23) or newer and Android System WebView 60 or newer.
+- Not in an app store. Install the APK from GitHub Releases, or add the repository to Obtainium to get updates. The app never checks for updates by itself.
+- Build: JDK 21 and the Android SDK (platform 36, Build Tools 36.0.0), then `./gradlew assembleDebug`. The file is `app/build/outputs/apk/debug/app-debug.apk`.
+- Made by abe238: https://abediaz.ai
+- Project Gutenberg is a trademark of its owner; this app is not affiliated with it.
