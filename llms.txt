@@ -3,9 +3,9 @@
 > A digital fast, with books. A free, open-source EPUB reader for Android 6.0 and newer, about 0.4 MB, for old tablets and phones. Apache 2.0.
 
 - Website: https://shelf-contained.abediaz.ai/
-- Source: https://github.com/abe238/shelf-contained (public from the first release)
-- Releases: https://github.com/abe238/shelf-contained/releases/latest (the website says "Coming soon" until the first one is out)
-- Newest app file, always at the same address from the first release: https://github.com/abe238/shelf-contained/releases/latest/download/shelf-contained.apk (checksum: the same address with .sha256 at the end)
+- Source: https://github.com/abe238/shelf-contained
+- Releases: https://github.com/abe238/shelf-contained/releases/latest
+- Newest app file, always at the same address: https://github.com/abe238/shelf-contained/releases/latest/download/shelf-contained.apk (checksum: the same address with .sha256 at the end)
 - Privacy: no app account, ads or analytics. The app connects only when the reader taps something that needs it. The Offline button turns every connection off.
 - Formats: EPUB without copy protection. No PDF, MOBI, AZW or copy-protected EPUB.
 - Ways to add a book: a file on the device; a Project Gutenberg search inside the app; a book server that speaks OPDS 1.2, such as Calibre-Web; the link of an EPUB shared from the browser.

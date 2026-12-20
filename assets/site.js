@@ -9,7 +9,7 @@
      "Get the app" at the top goes to the file and not to the Install section,
      and the text marked data-when="released" takes the place of data-when="soon".
      --------------------------------------------------------------------------- */
-  var RELEASED = false;
+  var RELEASED = true;
   var LINKS = {
     apk: 'https://github.com/abe238/shelf-contained/releases/latest/download/shelf-contained.apk',
     checksum: 'https://github.com/abe238/shelf-contained/releases/latest/download/shelf-contained.apk.sha256',

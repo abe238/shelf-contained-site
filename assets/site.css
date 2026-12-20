@@ -104,6 +104,16 @@ a:focus:not(:focus-visible), button:focus:not(:focus-visible), summary:focus:not
 .brand svg { margin-right: 10px; }
 .brand:hover { color: var(--amber-hi); }
 .nav-wide { display: none; }
+.head-star { margin-left: auto; margin-right: 4px; padding: 9px 14px; border: 1.5px solid var(--amber-low); border-radius: 999px; color: var(--amber-hi); font-weight: 600; font-size: 1rem; line-height: 22px; text-decoration: none; white-space: nowrap; }
+.head-star .star { margin-right: 6px; }
+.more-words { display: none; }
+@media (max-width: 359px) {
+  .header-in .brand { font-size: 1rem; }
+  .header-in .brand svg { display: none; }
+  .nav-small summary { white-space: nowrap; }
+  .head-star { padding: 11px; margin-right: 0; font-size: 0; line-height: 0; }
+  .head-star .star { margin-right: 0; }
+}
 .nav-wide a { display: inline-block; margin-left: 24px; padding: 10px 0; font-size: 1rem; color: var(--amber-low); text-decoration: none; transition: color .2s ease-out; }
 .nav-wide a:hover { color: var(--amber-hi); text-decoration: underline; }
 .nav-small summary { padding: 11px 14px; margin-right: -14px; border-radius: 8px; color: var(--amber); font-weight: 600; font-size: 1rem; line-height: 22px; cursor: pointer; list-style: none; }
@@ -369,9 +379,14 @@ body > abe-net-foot { --an-max: 1064px; }
   .f-keep { display: grid; grid-template-columns: 1fr 1fr; grid-gap: 0 32px; justify-items: center; align-items: end; }
   .f-keep-a { grid-column: 1 / 3; justify-self: start; }
 }
-@media (min-width: 700px) {
+@media (min-width: 480px) { .more-words { display: inline; } }
+@media (min-width: 1000px) {
   .nav-wide { display: block; }
   .nav-small { display: none; }
+  .header-in .nav-wide { order: 2; margin-left: auto; }
+  .head-star { order: 3; margin: 0 0 0 24px; }
+}
+@media (min-width: 700px) {
   .steps { display: grid; grid-template-columns: 1fr 1fr 1fr; margin-top: 44px; }
   .fast-steps { display: grid; grid-template-columns: 1fr 1fr 1fr; grid-gap: 0 28px; }
   .steps li { margin: 0; }
@@ -396,7 +411,6 @@ body > abe-net-foot { --an-max: 1064px; }
 @media (min-width: 920px) {
   .stars-in { display: flex; align-items: center; justify-content: space-between; }
   .stars .btn { flex: none; margin: 0 0 0 40px; }
-  .nav-wide .nav-star { color: var(--amber-hi); font-weight: 600; }
   .hero-actions .btn-line + .link-amber { display: table; }
   h2 { font-size: 2.75rem; }
   .big { font-size: 2.125rem; }
