@@ -200,7 +200,7 @@ abe-net,abe-net-foot{--an-bg:#0f0b08;--an-ink:#ecd3b0;--an-acc:#e7b87c;--an-mark
       <li>
         <svg class="deco spines" aria-hidden="true" focusable="false" viewBox="0 0 260 150"><rect class="c2" x="24" y="44" width="26" height="106" rx="1.5"/><path class="bd" d="M24 58h26M24 63h26M24 136h26"/><rect class="c4" x="51" y="30" width="32" height="120" rx="1.5"/><rect class="lb" x="57" y="54" width="20" height="30"/><rect class="c1" x="84" y="52" width="22" height="98" rx="1.5"/><path class="bd" d="M95 70v50"/><g transform="translate(0 -14)"><rect x="112" y="26" width="30" height="112" rx="1.5" fill="#d9ac78"/><path d="M112 42h30M112 47h30M112 122h30" stroke="#17110d" stroke-opacity=".5" stroke-width="1.5" fill="none"/></g><rect class="c3" x="148" y="40" width="28" height="110" rx="1.5"/><path class="bd" d="M148 54h28M148 60h28"/><rect class="c6" x="177" y="58" width="24" height="92" rx="1.5"/><rect class="c5" x="202" y="36" width="34" height="114" rx="1.5"/><rect class="lb" x="208" y="58" width="22" height="28"/></svg>
         <h3><span aria-hidden="true">2</span>Add books</h3>
-        <p>Grab your EPUBs, or search 75,000 free classics right in the app.</p>
+        <p>Grab your EPUB and MOBI files, or search 75,000 free classics right in the app.</p>
       </li>
       <li>
         <svg class="deco" aria-hidden="true" focusable="false" viewBox="0 0 260 150"><path d="M40 150l34-124h96l-30 124z" fill="#0d0907" stroke="#6a4a32" stroke-width="2"/><path d="M53 141l28-106h78l-26 106z" fill="#2b1e15"/><path d="M86 52h60M82 64h62M79 76h61M76 88h62M73 100h44" stroke="#d9ac78" stroke-width="4" stroke-linecap="round" opacity=".8"/><path d="M188 106h40v34c0 6-4 10-10 10h-20c-6 0-10-4-10-10z" fill="#8a6543"/><path d="M228 114h6c12 0 12 22 0 22h-6" fill="none" stroke="#8a6543" stroke-width="5"/><path d="M188 106h40" stroke="#d9ac78" stroke-width="3"/><path d="M200 96c-6-8 6-12 0-22M214 96c-6-8 6-12 0-22" fill="none" stroke="#7b5a3d" stroke-width="2.5" stroke-linecap="round"/></svg>
@@ -274,10 +274,10 @@ abe-net,abe-net-foot{--an-bg:#0f0b08;--an-ink:#ecd3b0;--an-acc:#e7b87c;--an-mark
       <div class="f-add-text">
         <h3 class="big">Four ways to add a book</h3>
         <dl class="ways">
-          <div><dt>A file on the device</dt><dd>Pick one or more EPUB files.</dd></div>
+          <div><dt>A file on the device</dt><dd>Pick one or more EPUB or MOBI files.</dd></div>
           <div><dt>Project Gutenberg</dt><dd>Search more than 75,000 free books and download them inside the app.</dd></div>
           <div><dt>Your own book server</dt><dd>Browse Calibre-Web, or another server that speaks OPDS, at home or on the web.</dd></div>
-          <div><dt>A link from the browser</dt><dd>Share the link of an EPUB. The app asks first, then downloads the book and opens it.</dd></div>
+          <div><dt>A link from the browser</dt><dd>Share the link of an EPUB or MOBI file. The app asks first, then downloads the book and opens it.</dd></div>
         </dl>
       </div>
     </div>
@@ -312,7 +312,7 @@ abe-net,abe-net-foot{--an-bg:#0f0b08;--an-ink:#ecd3b0;--an-acc:#e7b87c;--an-mark
     <h3 class="big">What it does not do</h3>
     <p>Four gaps on the shelf, left on purpose.</p>
     <ul>
-      <li class="g1"><b>PDF and Kindle files</b><span>EPUB today. MOBI (DRM-free) coming in version 1.1.</span></li>
+      <li class="g1"><b>PDF and locked books</b><span>It opens EPUB and MOBI (DRM-free).</span></li>
       <li class="g2"><b>Library loans</b><span>Copy-protected loans open only in the library's own app.</span></li>
       <li class="g3"><b>Sync</b><span>Nothing moves between devices unless you move a backup file.</span></li>
       <li class="g4"><b>App stores</b><span>You install it from GitHub.</span></li>
@@ -428,11 +428,11 @@ adb install app/build/outputs/apk/debug/app-debug.apk</code></pre>
   <div class="wrap faq-in">
     <h2 id="faq-heading">Questions</h2>
     <div class="faq-list">
-      <details><summary>Which books can I get?</summary><p><b>EPUB today. MOBI (DRM-free) coming in version 1.1.</b> Any EPUB without copy protection works. That covers the classics, a lot of new indie books, and the books you already own as files. PDF and copy-protected books don't open.</p></details>
+      <details><summary>Which books can I get?</summary><p><b>EPUB and MOBI (DRM-free).</b> AZW and AZW3 files without copy protection work too. That covers the classics, a lot of new indie books, and the books you already own as files. PDF, KFX and copy-protected books don't open.</p></details>
       <details><summary>Which free libraries are built in?</summary><p><b>Project Gutenberg</b>: search over 75,000 free classics right inside the app and download them in one tap. <b>Standard Ebooks</b>: beautifully formatted public-domain classics. <b>Internet Archive</b> and <b>ManyBooks</b>: huge free collections. On any of these sites, pick the EPUB download, then open the file with Shelf Contained.</p></details>
       <details><summary>Can I use my library card?</summary><p>Yes, in Libby. The Free books tab has a link that opens Libby. Library loans are copy protected, so you read them in Libby itself, while everything else lives in Shelf Contained.</p></details>
       <details><summary>How do I connect my home book server or NAS?</summary><p>Run a free book server such as Calibre-Web or Calibre-Web Automated on your NAS or computer. In Shelf Contained, open <b>Book servers</b>, tap <b>Add a book server</b>, and type its address, for example <code>http://192.168.1.20:8083/opds</code>. Browse your shelves and tap the arrow on any cover to download it. Servers on the web work too, over https, and your login is stored encrypted on the device.</p></details>
-      <details><summary>How do I add a book I already have?</summary><p>Tap <b>Add a book</b> and pick the EPUB file. You can also share a download link into the app, or open an EPUB from your Downloads with Shelf Contained.</p></details>
+      <details><summary>How do I add a book I already have?</summary><p>Tap <b>Add a book</b> and pick the EPUB or MOBI file. You can also share a download link into the app, or open a book from your Downloads with Shelf Contained.</p></details>
       <details><summary>Does it work on my old tablet?</summary><p>If it runs Android 6.0 or newer, almost certainly. That's ten-year-old hardware. If its built-in web viewer is too old, the app says so plainly and tells you what to update.</p></details>
     </div>
   </div>
