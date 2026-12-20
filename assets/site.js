@@ -1,43 +1,12 @@
 /* Shelf Contained, site script. ES5, for old Android browsers.
-   Without it the page shows everything and the buttons stay "Coming soon". */
+   Without it the page shows everything, and every button still works. */
 (function () {
   'use strict';
-
-  /* ---------------------------------------------------------------------------
-     RELEASE SWITCH. When the first release is public, set RELEASED to true.
-     Each "Coming soon" (data-release="soon") becomes a link to the address below,
-     "Get the app" at the top goes to the file and not to the Install section,
-     and the text marked data-when="released" takes the place of data-when="soon".
-     --------------------------------------------------------------------------- */
-  var RELEASED = true;
-  var LINKS = {
-    apk: 'https://github.com/abe238/shelf-contained/releases/latest/download/shelf-contained.apk',
-    checksum: 'https://github.com/abe238/shelf-contained/releases/latest/download/shelf-contained.apk.sha256',
-    releases: 'https://github.com/abe238/shelf-contained/releases/latest',
-    obtainium: 'obtainium://add/https://github.com/abe238/shelf-contained',
-    source: 'https://github.com/abe238/shelf-contained',
-    privacy: 'https://github.com/abe238/shelf-contained/blob/main/PRIVACY.md'
-  };
 
   var root = document.documentElement;
 
   function all(selector, parent) {
     return Array.prototype.slice.call((parent || document).querySelectorAll(selector));
-  }
-
-  if (RELEASED) {
-    all('[data-release="soon"]').forEach(function (el) {
-      var a = document.createElement('a');
-      a.className = el.getAttribute('data-release-class') || 'btn btn-green';
-      a.href = LINKS[el.getAttribute('data-release-to')];
-      a.setAttribute('data-release', 'out');
-      a.textContent = el.getAttribute('data-release-label');
-      el.parentNode.replaceChild(a, el);
-    });
-    all('[data-release-href]').forEach(function (a) { a.href = LINKS[a.getAttribute('data-release-href')]; });
-    all('[data-when]').forEach(function (el) {
-      el.hidden = el.getAttribute('data-when') !== 'released';
-    });
   }
 
   /* ---- Small menu: close it after a choice, on Escape and on a tap outside ---- */

@@ -6,12 +6,13 @@
 - Source: https://github.com/abe238/shelf-contained
 - Releases: https://github.com/abe238/shelf-contained/releases/latest
 - Newest app file, always at the same address: https://github.com/abe238/shelf-contained/releases/latest/download/shelf-contained.apk (checksum: the same address with .sha256 at the end)
-- Privacy: no app account, ads or analytics. The app connects only when the reader taps something that needs it. The Offline button turns every connection off.
+- Newest version: 1.2.0 (it adds read aloud, a switch that keeps the screen on, and faster adding of very large Kindle books)
+- Privacy: no app account, ads or analytics. The app connects only when the reader taps something that needs it, or while the optional Google Cloud voice reads. The Offline button turns every connection off.
 - Formats: EPUB and MOBI (DRM-free), also PRC, AZW and AZW3 without copy protection. No PDF, KFX or copy-protected books. Book servers and the Gutenberg search offer EPUB only.
-- Ways to add a book: a file on the device; a Project Gutenberg search inside the app; a book server that speaks OPDS 1.2, such as Calibre-Web; the link of an EPUB shared from the browser.
+- Ways to add a book: a file on the device; a Project Gutenberg search inside the app; a book server that speaks OPDS 1.2, such as Calibre-Web; the link of an EPUB or MOBI file shared from the browser.
 - Book servers: `http://` only for private home addresses, without a login; `https://` for everything else, with an optional login that is stored encrypted on the device.
 - Reading: three book typefaces, text size, day, night and automatic colors, brightness, warmth, contents, bookmarks, highlights, search in a book and in the library, favorites.
-- Read aloud: tap Play in a book. It uses an offline voice of the device, free. A better free and offline voice on Android 10 or newer: SherpaTTS from F-Droid. Optional, off by default: a Google Cloud (WaveNet) voice with the reader's own key, which sends the text of the book to Google and costs money past the free amount. Guide: https://github.com/abe238/shelf-contained/blob/main/docs/read-aloud.md
+- Read aloud: tap Play in a book. It uses an offline voice of the device, free. A better free and offline voice on Android 10 or newer: SherpaTTS from F-Droid. Optional, off by default: a Google Cloud voice (WaveNet) with the reader's own key. The text of the book then goes to Google, and past the free amount Google charges you. Guide: https://github.com/abe238/shelf-contained/blob/main/docs/read-aloud.md
 - Backup: one file with places, bookmarks, highlights, favorites and settings. It does not hold books, book servers, logins or a Google key, and it is not encrypted. There is no sync.
 - Needs: Android 6.0 (API 23) or newer and Android System WebView 60 or newer.
 - Not in an app store. Install the APK from GitHub Releases, or add the repository to Obtainium (Android 8 or newer) to get updates. The app never checks for updates by itself.

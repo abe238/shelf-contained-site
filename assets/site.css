@@ -77,7 +77,6 @@ a:focus:not(:focus-visible), button:focus:not(:focus-visible), summary:focus:not
 .btn.btn-line { padding-top: 12.5px; padding-bottom: 12.5px; }
 .btn-line:hover { border-color: var(--amber-hi); }
 .star { display: inline-block; margin: 0 8px 0 0; vertical-align: -3px; }
-.btn-soon { padding: 12px 22px; border: 1.5px dashed #7b8784; color: var(--muted); cursor: default; }
 
 /* ---- Device frames. Every screenshot keeps its own proportions. ---- */
 .device { position: relative; background: #202524; border: 1px solid #3b4341; box-shadow: 0 22px 40px -14px rgba(20, 26, 25, .38), 0 3px 8px rgba(20, 26, 25, .12); }
@@ -318,7 +317,6 @@ h1 { font-size: 2.625rem; line-height: 1.05; letter-spacing: -.022em; color: var
 .way p .btn { margin-top: 8px; }
 .way-build { margin-top: 36px; padding: 28px 20px 22px; border-radius: 14px; background: var(--ink); color: #d4dbd9; }
 .way-build h3 { color: #f3f5f4; }
-.way-build .btn-soon { border-color: #8d9996; color: #d4dbd9; }
 .way-build .btn-green { background: #d9ac78; color: var(--night); }
 .way-build li a { color: var(--amber-hi); }
 .way ol { margin: 12px 0 0; padding-left: 1.3em; max-width: 36em; }
