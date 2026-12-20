@@ -13,6 +13,7 @@
 - Book servers: `http://` only for private home addresses, without a login; `https://` for everything else, with an optional login that is stored encrypted on the device.
 - Reading: three book typefaces, text size, day, night and automatic colors, brightness, warmth, contents, bookmarks, highlights, search in a book and in the library, favorites.
 - Read aloud: tap Play in a book. It uses an offline voice of the device, free. A better free and offline voice on Android 10 or newer: SherpaTTS from F-Droid. Optional, off by default: a Google Cloud voice (WaveNet) with the reader's own key. The text of the book then goes to Google, and past the free amount Google charges you. Guide: https://github.com/abe238/shelf-contained/blob/main/docs/read-aloud.md
+- Speed of version 1.3.0 on an Android 6 tablet from 2016, in a book with one very long chapter, average of 20 rounds: the next page is drawn 89 ms after the button, the long chapter opens in 1.47 seconds, and the app uses about 72,400 KB of memory. A new version that does worse is not released.
 - Backup: one file with places, bookmarks, highlights, favorites and settings. It does not hold books, book servers, logins or a Google key, and it is not encrypted. There is no sync.
 - Needs: Android 6.0 (API 23) or newer and Android System WebView 60 or newer.
 - Not in an app store. Install the APK from GitHub Releases, or add the repository to Obtainium (Android 8 or newer) to get updates. The app never checks for updates by itself.
